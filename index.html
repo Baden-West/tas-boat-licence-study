@@ -1,0 +1,1999 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A searchable study reference for the Tasmanian Motor Boat Licence, condensed from the MAST Tasmanian Safe Boating Handbook (June 2024), with all seven Boating Knowledge Tests as self-marking quizzes and 70 flashcards.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF3F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A161D" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tassie Boat Licence Study Kit">
+<meta property="og:description" content="Every examinable point from the MAST Tasmanian Safe Boating Handbook, rebuilt for lookup and drilling.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%22.9em%22%20font-size%3D%2290%22%3E%E2%9A%93%3C%2Ftext%3E%3C%2Fsvg%3E">
+<title>Tassie Boat Licence Study Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>*{margin:0;padding:0}</style>
+</head>
+<body>
+<style>
+:root{
+  --ground:#EDF3F5; --surface:#FFFFFF; --surface-2:#F5FAFB; --surface-3:#E4EDF0;
+  --ink:#0D1F28; --ink-2:#3C5561; --ink-3:#6C848F;
+  --rule:#D2DFE4; --rule-strong:#B3C6CD;
+  --accent:#AE1560; --accent-2:#8E1150; --accent-soft:#FAE7F0;
+  --port:#C62828; --stbd:#0B7C46; --card:#C79210; --card-fill:#E9B62C;
+  --ok:#0B7C46; --ok-soft:#E3F3EA; --bad:#C0392B; --bad-soft:#FBE9E7;
+  --shadow:0 1px 2px rgba(13,31,40,.05), 0 8px 24px -16px rgba(13,31,40,.28);
+  --black:#161C20; --markline:#161C20; --white:#FFFFFF;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#0A161D; --surface:#11212A; --surface-2:#162A34; --surface-3:#1D3540;
+    --ink:#E4EDF0; --ink-2:#A6BDC6; --ink-3:#7B939E;
+    --rule:#223D47; --rule-strong:#32545F;
+    --accent:#FF74AC; --accent-2:#FF9CC4; --accent-soft:#33121F;
+    --port:#FF6F63; --stbd:#3FC489; --card:#F0C44C; --card-fill:#D8A62B;
+    --ok:#3FC489; --ok-soft:#0F2A20; --bad:#FF7B6B; --bad-soft:#2E1512;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 30px -18px rgba(0,0,0,.8);
+    --black:#04080B; --markline:#7E97A2; --white:#F2F7F8;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#0A161D; --surface:#11212A; --surface-2:#162A34; --surface-3:#1D3540;
+  --ink:#E4EDF0; --ink-2:#A6BDC6; --ink-3:#7B939E;
+  --rule:#223D47; --rule-strong:#32545F;
+  --accent:#FF74AC; --accent-2:#FF9CC4; --accent-soft:#33121F;
+  --port:#FF6F63; --stbd:#3FC489; --card:#F0C44C; --card-fill:#D8A62B;
+  --ok:#3FC489; --ok-soft:#0F2A20; --bad:#FF7B6B; --bad-soft:#2E1512;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 30px -18px rgba(0,0,0,.8);
+  --black:#04080B; --markline:#7E97A2; --white:#F2F7F8;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:"Barlow","Helvetica Neue",Arial,sans-serif;
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.disp{font-family:"Barlow Condensed","Arial Narrow",sans-serif; text-wrap:balance; margin:0}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace; font-variant-numeric:tabular-nums}
+a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:2px}
+:focus-visible{outline:2.5px solid var(--accent); outline-offset:2px; border-radius:2px}
+
+/* ---------- shell ---------- */
+.wrap{max-width:1240px; margin:0 auto; padding:0 20px 96px}
+.masthead{
+  border-bottom:1px solid var(--rule);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--accent) 5%, var(--surface)) 0%, var(--surface) 100%);
+}
+.masthead-in{max-width:1240px; margin:0 auto; padding:26px 20px 22px; display:flex; flex-wrap:wrap; gap:22px; align-items:flex-end; justify-content:space-between}
+.brandline{display:flex; align-items:center; gap:12px; font-family:"Barlow Condensed",sans-serif; font-weight:600; font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:4px}
+.brandline::after{content:""; flex:1; height:1px; background:var(--rule-strong); min-width:24px}
+h1{font-size:clamp(34px,5.2vw,52px); font-weight:700; letter-spacing:-.005em; line-height:.98; text-transform:uppercase}
+.sub{color:var(--ink-2); max-width:56ch; margin-top:10px; font-size:15.5px}
+.mast-tools{display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+
+.btn{
+  font-family:"Barlow Condensed",sans-serif; font-weight:600; font-size:14px; letter-spacing:.09em; text-transform:uppercase;
+  background:var(--surface); color:var(--ink-2); border:1px solid var(--rule-strong); border-radius:3px;
+  padding:8px 13px; cursor:pointer; line-height:1.2; transition:.14s;
+}
+.btn:hover{border-color:var(--accent); color:var(--accent)}
+.btn.on{background:var(--accent); border-color:var(--accent); color:#fff}
+
+/* ---------- search ---------- */
+.searchbar{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--ground) 92%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--rule); padding:10px 0}
+.searchbar-in{max-width:1240px; margin:0 auto; padding:0 20px; display:flex; gap:10px; align-items:center}
+#q{
+  flex:1; min-width:0; font:inherit; font-size:16px; color:var(--ink);
+  background:var(--surface); border:1px solid var(--rule-strong); border-radius:3px; padding:9px 13px;
+}
+#q::placeholder{color:var(--ink-3)}
+#qcount{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--ink-3); white-space:nowrap}
+
+/* ---------- layout ---------- */
+.cols{display:grid; grid-template-columns:minmax(0,1fr); gap:36px; margin-top:30px}
+main#main{min-width:0}
+@media(min-width:1000px){ .cols{grid-template-columns:236px minmax(0,1fr)} }
+nav.toc{display:none}
+@media(min-width:1000px){
+  nav.toc{display:block; position:sticky; top:64px; align-self:start; max-height:calc(100vh - 88px); overflow-y:auto; padding-right:6px}
+}
+.toc h4{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); font-weight:600; margin:0 0 8px}
+.toc ol{list-style:none; margin:0 0 20px; padding:0; border-left:1px solid var(--rule)}
+.toc a{display:block; padding:4.5px 0 4.5px 12px; margin-left:-1px; border-left:2px solid transparent; color:var(--ink-2); text-decoration:none; font-size:14px; line-height:1.3}
+.toc a:hover{color:var(--accent)}
+.toc a.active{color:var(--accent); border-left-color:var(--accent); font-weight:600}
+.toc .num{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-3); margin-right:6px}
+
+/* ---------- sections ---------- */
+section.sec{scroll-margin-top:72px; margin-bottom:14px; background:var(--surface); border:1px solid var(--rule); border-radius:5px; box-shadow:var(--shadow); overflow:hidden}
+.sechead{display:flex; gap:14px; align-items:baseline; width:100%; text-align:left; background:var(--surface); border:0; border-bottom:1px solid transparent; padding:16px 20px; cursor:pointer; color:inherit; font:inherit}
+section.sec.open .sechead{border-bottom-color:var(--rule)}
+.sechead .idx{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--accent); font-weight:600; padding-top:5px}
+.sechead h2{font-size:25px; font-weight:600; text-transform:uppercase; letter-spacing:.005em; flex:1; line-height:1.1}
+.sechead .chev{color:var(--ink-3); font-size:13px; transition:transform .18s; padding-top:6px}
+section.sec.open .chev{transform:rotate(90deg)}
+.pages{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-3); padding-top:6px; white-space:nowrap}
+.secbody{padding:4px 20px 24px; display:none}
+section.sec.open .secbody{display:block}
+.secbody > *{max-width:74ch}
+.secbody > .wide, .secbody > .tablewrap, .secbody > .grid, .secbody > .figrow, .secbody > .quiz{max-width:none}
+
+h3{font-size:19px; font-weight:600; text-transform:uppercase; letter-spacing:.03em; margin:26px 0 8px; color:var(--ink); display:flex; align-items:center; gap:10px}
+h3::before{content:""; width:14px; height:2px; background:var(--accent); flex:none}
+h4{font-size:15.5px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--ink-2); margin:18px 0 6px}
+p{margin:9px 0}
+ul,ol{margin:9px 0; padding-left:22px}
+li{margin:4px 0}
+li::marker{color:var(--ink-3)}
+strong{font-weight:600}
+em.t{font-style:normal; font-weight:600; color:var(--accent)}
+
+/* ---------- key facts ---------- */
+.key{
+  border-left:3px solid var(--accent); background:var(--accent-soft);
+  padding:12px 16px; margin:16px 0; border-radius:0 4px 4px 0;
+}
+.key .klab{font-family:"Barlow Condensed",sans-serif; font-weight:700; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:2px}
+.key p:first-of-type{margin-top:0} .key p:last-child{margin-bottom:0}
+.key ul{margin:4px 0 0}
+
+.warn{border-left:3px solid var(--card); background:color-mix(in srgb, var(--card) 12%, var(--surface)); padding:12px 16px; margin:16px 0; border-radius:0 4px 4px 0}
+.warn .klab{font-family:"Barlow Condensed",sans-serif; font-weight:700; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--card); display:block; margin-bottom:2px}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto; margin:16px 0; border:1px solid var(--rule); border-radius:4px}
+table{border-collapse:collapse; width:100%; font-size:14.5px; min-width:420px}
+caption{caption-side:top; text-align:left; font-family:"Barlow Condensed",sans-serif; font-weight:600; text-transform:uppercase; letter-spacing:.1em; font-size:12px; color:var(--ink-3); padding:10px 12px 8px}
+th,td{padding:8px 12px; text-align:left; border-bottom:1px solid var(--rule); vertical-align:top}
+thead th{background:var(--surface-2); font-family:"Barlow Condensed",sans-serif; font-weight:600; font-size:13.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-2); border-bottom:1px solid var(--rule-strong); white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:var(--surface-2)}
+td.num,th.num{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums; white-space:nowrap}
+.yes{color:var(--ok); font-weight:700}
+.no{color:var(--ink-3)}
+.rec{font-size:12.5px; color:var(--ink-3); font-style:italic}
+
+/* ---------- misc blocks ---------- */
+.grid{display:grid; gap:14px; margin:16px 0}
+@media(min-width:640px){ .g2{grid-template-columns:1fr 1fr} .g3{grid-template-columns:repeat(3,1fr)} }
+.card{border:1px solid var(--rule); border-radius:4px; padding:13px 15px; background:var(--surface-2)}
+.card h4{margin-top:0}
+.card p:last-child{margin-bottom:0}
+
+.numstrip{display:grid; gap:1px; background:var(--rule); border:1px solid var(--rule); border-radius:4px; overflow:hidden; margin:18px 0}
+@media(min-width:520px){.numstrip{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:880px){.numstrip{grid-template-columns:repeat(4,1fr)}}
+.ns{background:var(--surface); padding:12px 14px}
+.ns b{display:block; font-family:"IBM Plex Mono",monospace; font-size:23px; font-weight:600; color:var(--accent); line-height:1.1; letter-spacing:-.02em}
+.ns span{display:block; font-size:13px; color:var(--ink-2); margin-top:3px; line-height:1.35}
+
+.figrow{display:grid; gap:16px; margin:18px 0}
+@media(min-width:560px){.figrow{grid-template-columns:repeat(auto-fit,minmax(232px,1fr))}}
+figure{margin:0; border:1px solid var(--rule); border-radius:4px; padding:14px; background:var(--surface-2); text-align:center}
+figure svg{display:block; margin:0 auto; max-width:100%; height:auto}
+figcaption{font-size:13px; color:var(--ink-2); margin-top:9px; text-align:left; line-height:1.45}
+figcaption b{display:block; font-family:"Barlow Condensed",sans-serif; text-transform:uppercase; letter-spacing:.07em; font-size:13.5px; color:var(--ink); margin-bottom:1px}
+.lightchar{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--accent); display:block; margin-top:3px}
+
+/* ---------- quiz ---------- */
+.quiz{border:1px solid var(--rule-strong); border-radius:4px; margin:22px 0; overflow:hidden; background:var(--surface)}
+.quizhead{background:var(--surface-3); padding:10px 16px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; border-bottom:1px solid var(--rule-strong)}
+.quizhead b{font-family:"Barlow Condensed",sans-serif; font-size:16px; font-weight:600; letter-spacing:.09em; text-transform:uppercase}
+.score{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--ink-2)}
+.qq{padding:14px 16px; border-bottom:1px solid var(--rule)}
+.qq:last-child{border-bottom:0}
+.qq > p{margin:0 0 9px; font-weight:600; font-size:15.5px}
+.qq > p .qn{font-family:"IBM Plex Mono",monospace; color:var(--accent); font-size:13px; margin-right:6px}
+.opts{display:flex; flex-direction:column; gap:6px}
+.opt{
+  display:flex; gap:10px; align-items:flex-start; text-align:left; width:100%;
+  background:var(--surface-2); border:1px solid var(--rule); border-radius:3px; padding:8px 11px;
+  cursor:pointer; font:inherit; font-size:15px; color:var(--ink); transition:.12s; line-height:1.45;
+}
+.opt:hover:not(:disabled){border-color:var(--accent-2); background:var(--surface)}
+.opt .lt{font-family:"IBM Plex Mono",monospace; font-weight:600; color:var(--ink-3); flex:none}
+.opt.correct{background:var(--ok-soft); border-color:var(--ok)} .opt.correct .lt{color:var(--ok)}
+.opt.wrong{background:var(--bad-soft); border-color:var(--bad)} .opt.wrong .lt{color:var(--bad)}
+.opt:disabled{cursor:default}
+.why{display:none; margin:9px 0 0; font-size:14px; color:var(--ink-2); border-left:2px solid var(--accent); padding-left:11px}
+.qq.done .why{display:block}
+.multi .opt.sel{border-color:var(--accent); background:var(--accent-soft)}
+
+/* ---------- flashcards ---------- */
+.fcwrap{border:1px solid var(--rule-strong); border-radius:5px; background:var(--surface); overflow:hidden; margin:18px 0}
+.fcbar{display:flex; justify-content:space-between; align-items:center; gap:10px; padding:9px 14px; background:var(--surface-3); border-bottom:1px solid var(--rule-strong); flex-wrap:wrap}
+.fcbar .mono{font-size:12.5px; color:var(--ink-2)}
+.fc{min-height:190px; display:flex; flex-direction:column; justify-content:center; gap:12px; padding:26px 22px; cursor:pointer; text-align:center}
+.fc .tag{font-family:"Barlow Condensed",sans-serif; font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:600}
+.fc .front{font-family:"Barlow Condensed",sans-serif; font-size:clamp(21px,3.4vw,29px); font-weight:600; line-height:1.15; text-transform:uppercase; max-width:34ch; margin:0 auto}
+.fc .back{font-size:16.5px; color:var(--ink-2); max-width:56ch; margin:0 auto; display:none}
+.fc.flipped .back{display:block}
+.fc .hint{font-size:12.5px; color:var(--ink-3); font-family:"IBM Plex Mono",monospace}
+.fc.flipped .hint{display:none}
+.fcnav{display:flex; gap:8px; padding:11px 14px; border-top:1px solid var(--rule); justify-content:center; flex-wrap:wrap}
+
+mark{background:color-mix(in srgb, var(--card) 45%, transparent); color:inherit; border-radius:2px; padding:0 1px}
+.hidden{display:none !important}
+.nores{padding:30px 4px; color:var(--ink-3); text-align:center; font-style:italic}
+footer.foot{margin-top:34px; padding-top:18px; border-top:1px solid var(--rule); color:var(--ink-3); font-size:13.5px; max-width:74ch}
+@media (prefers-reduced-motion:reduce){ *{transition:none !important; animation:none !important} }
+@media print{
+  .searchbar,nav.toc,.mast-tools,.fcwrap,.chev{display:none !important}
+  section.sec .secbody{display:block !important}
+  section.sec{break-inside:avoid; box-shadow:none}
+  body{background:#fff}
+}
+</style>
+<header class="masthead">
+  <div class="masthead-in">
+    <div>
+      <div class="brandline">Tasmanian Motor Boat Licence · MAST BoatSafe</div>
+      <h1>Tassie Boat Licence<br>Study Kit</h1>
+      <p class="sub">Every examinable point from the <em>Tasmanian Safe Boating Handbook</em> (MAST, June 2024), rebuilt for lookup and drilling. All seven Boating Knowledge Tests are here as self-marking quizzes.</p>
+    </div>
+    <div class="mast-tools">
+      <button class="btn" id="expandAll" type="button">Expand all</button>
+      <button class="btn" id="collapseAll" type="button">Collapse all</button>
+      <button class="btn" id="toQuiz" type="button">Jump to tests</button>
+    </div>
+  </div>
+</header>
+
+<div class="searchbar">
+  <div class="searchbar-in">
+    <input id="q" type="search" placeholder="Search the handbook — try &ldquo;5 knots&rdquo;, &ldquo;EPIRB&rdquo;, &ldquo;cardinal&rdquo;, &ldquo;overtaking&rdquo;&hellip;" autocomplete="off" spellcheck="false">
+    <span id="qcount"></span>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="cols">
+  <nav class="toc" aria-label="Contents">
+    <h4>Contents</h4>
+    <ol id="tocList"></ol>
+    <h4>Handbook</h4>
+    <p style="font-size:13px;color:var(--ink-3);line-height:1.45;margin:0">Source: MAST <i>Tasmanian Safe Boating Handbook</i>, June 2024 (72&nbsp;pp). Page numbers on each section point back to the PDF.</p>
+  </nav>
+
+  <main id="main">
+
+<!-- ============ 01 ============ -->
+<section class="sec open" id="s-facts" data-title="Fast facts — the numbers">
+  <button class="sechead" type="button"><span class="idx">01</span><h2>Fast facts — the numbers</h2><span class="pages">memorise</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>If you learn nothing else, learn these. Almost every distance, limit and threshold the examiner can ask about lives in this table.</p>
+
+    <div class="numstrip">
+      <div class="ns"><b>4 hp</b><span>Engine size at which a licence <em>and</em> registration become compulsory</span></div>
+      <div class="ns"><b>5 kn</b><span>The speed limit inside the 60&nbsp;m and 120&nbsp;m zones — roughly a fast walking pace</span></div>
+      <div class="ns"><b>60 m</b><span>Of a wharf, jetty, mooring, the shoreline or another boat</span></div>
+      <div class="ns"><b>120 m</b><span>Of a swimmer, a wader, or a dive flag &ldquo;A&rdquo;</span></div>
+      <div class="ns"><b>200 m</b><span>No freestyling near a swimmer, or near shore if a dwelling is within 100&nbsp;m of it</span></div>
+      <div class="ns"><b>6 m</b><span>Under 6&nbsp;m and under power: life jackets must be <em>worn</em></span></div>
+      <div class="ns"><b>12 yrs</b><span>Minimum age for a provisional licence &amp; PWC endorsement; under 12s must wear a jacket at all times under power</span></div>
+      <div class="ns"><b>0.05</b><span>Blood alcohol limit — same as driving</span></div>
+      <div class="ns"><b>2 nm</b><span>Sheltered waters extend 2&nbsp;nautical miles seaward (north &amp; east coasts)</span></div>
+      <div class="ns"><b>3 : 1</b><span>Anchor rope paid out = 3&times; water depth (more in rough weather)</span></div>
+      <div class="ns"><b>150 mm</b><span>Registration number height on each side of a boat (PWC: 100&nbsp;mm, near the bow)</span></div>
+      <div class="ns"><b>14 days</b><span>To lodge a change of registered operator, or a mooring change of ownership</span></div>
+      <div class="ns"><b>14 yrs</b><span>Minimum age of a ski observer (12 with a provisional licence)</span></div>
+      <div class="ns"><b>3</b><span>Maximum skiers towed at once — daylight hours only</span></div>
+      <div class="ns"><b>500&times;400</b><span>Dive flag &ldquo;A&rdquo; minimum size in mm, visible 360&deg;</span></div>
+      <div class="ns"><b>406 MHz</b><span>The only EPIRB frequency the satellite system detects (AS&nbsp;4280.1)</span></div>
+      <div class="ns"><b>CH 16</b><span>VHF distress &amp; calling channel — keep it on, INTL mode</span></div>
+      <div class="ns"><b>0.5 nm</b><span>How far a tender may work from its mother ship on the parent registration</span></div>
+      <div class="ns"><b>1&nbsp;:&nbsp;10&nbsp;:&nbsp;1</b><span>Cold water: 1&nbsp;min cold shock, 10&nbsp;min incapacitation, 1&nbsp;hr hypothermia</span></div>
+      <div class="ns"><b>1/3</b><span>Fuel rule: out, back, and a third in reserve</span></div>
+    </div>
+
+    <h3>Sound signals — learn cold</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th class="num">Blasts</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1 short</td><td>I am altering course to <strong>starboard</strong></td></tr>
+        <tr><td class="num">2 short</td><td>I am altering course to <strong>port</strong></td></tr>
+        <tr><td class="num">3 short</td><td>I am operating engines <strong>astern</strong> (stopping)</td></tr>
+        <tr><td class="num">5 or more short</td><td>I am unsure of your intentions and doubt you are taking sufficient action to avoid collision</td></tr>
+        <tr><td class="num">1 long (10 s)</td><td>Used at the Tasman Bridge: a vessel signalling it intends to pass under the main span</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Renewal dates</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Item</th><th class="num">Due</th></tr></thead>
+      <tbody>
+        <tr><td>Recreational boat registration</td><td class="num">31 December, each year</td></tr>
+        <tr><td>Mooring registration</td><td class="num">30 June, each year</td></tr>
+        <tr><td>Motor boat licence (valid up to 3 years)</td><td class="num">30 June</td></tr>
+        <tr><td>PWC endorsement</td><td class="num">30 June (with the licence)</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="sec" id="s-licence" data-title="Licences &amp; registration">
+  <button class="sechead" type="button"><span class="idx">02</span><h2>Licences &amp; registration</h2><span class="pages">pp. 5–14</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">The core rule</span>
+      <p>A licence is required to operate <strong>any recreational vessel with an engine of 4&nbsp;hp or greater</strong> — and that same 4&nbsp;hp threshold is what makes a vessel require <strong>registration</strong>. PWC are included.</p>
+    </div>
+
+    <h3>Getting the licence</h3>
+    <ul>
+      <li>The <strong>MAST BoatSafe Practical Tuition Course</strong> is the <em>only</em> way to attain a Tasmanian Motor Boat Licence. Accredited providers deliver both theory and practical — usually <strong>4 to 5 hours</strong>.</li>
+      <li>The theory competencies are exactly what's in this handbook. You sit the test with the accredited provider; once they're satisfied you've met the competencies (practical included), <strong>MAST issues the licence</strong>.</li>
+      <li>An online <strong>Practice Licence Test</strong> is available on the MAST website.</li>
+    </ul>
+
+    <h3>PWC endorsement</h3>
+    <ul>
+      <li>To operate a PWC you need a valid Motor Boat Licence <strong>plus a PWC endorsement</strong>, obtained by completing a PWC Practical Course with an accredited provider and passing a written test.</li>
+      <li>Minimum age for the endorsement is <strong>12</strong>; operators aged 12–17 must be accompanied by a responsible adult, follow specific speed limits, and may not tow skiers.</li>
+      <li>An interstate licence is recognised for motor boats, but it <strong>must also carry a PWC endorsement</strong> to operate a PWC here.</li>
+    </ul>
+
+    <h3>Provisional licence — restrictions</h3>
+    <p>For people aged <strong>12 to 17</strong>. Pre-requisites are the same as a full licence. Holders:</p>
+    <ul>
+      <li>must be <strong>accompanied by a responsible adult</strong>;</li>
+      <li>must <strong>not take charge of a motor boat at night</strong>;</li>
+      <li>must <strong>never exceed 20 knots</strong>;</li>
+      <li>must <strong>not tow a skier</strong>;</li>
+      <li>must not tow an aquaplaner at more than <strong>10 knots</strong>.</li>
+    </ul>
+
+    <h3>Other licences &amp; commercial use</h3>
+    <ul>
+      <li>A current licence from another State is accepted — but if you become a <strong>Tasmanian resident it must be transferred</strong> to a Tasmanian licence.</li>
+      <li>A <strong>Certificate of Competency is not accepted</strong> for a recreational vessel — you still need a Motor Boat Licence.</li>
+      <li>Conversely, a Motor Boat Licence is <strong>recreational only</strong>. Commercial operation needs a Certificate of Competency (AMSA Connect 1800&nbsp;627&nbsp;484) and the vessel must comply with the National Law.</li>
+      <li>A <strong>hire and drive vessel not exceeding 8 knots</strong> may be operated without a licence, provided adequate training is given. All hire-and-drive and charter vessels must be in commercial survey with an AMSA Certificate of Survey.</li>
+      <li>An expired licence may require you to re-sit BoatSafe — call MAST. You can be <strong>fined for being in charge without a licence</strong>.</li>
+    </ul>
+
+    <h3>Registration</h3>
+    <div class="tablewrap"><table>
+      <tbody>
+        <tr><th style="width:34%">Needs registering</th><td>Any vessel with a motor of <strong>4 hp or greater</strong>.</td></tr>
+        <tr><th>Numbers displayed</th><td><strong>150 mm high, on each side</strong> of the vessel.</td></tr>
+        <tr><th>Tenders</th><td>No separate registration if the tender <strong>does not exceed 4.5 m</strong> and is used <strong>within 0.5 nautical miles</strong> of the larger vessel — it carries the larger vessel's number.</td></tr>
+        <tr><th>Interstate vessels</th><td>Valid interstate registration is fine when visiting; <strong>3 months or more</strong> in Tasmania and it must be registered here.</td></tr>
+        <tr><th>Expired</th><td>Re-register with <strong>new numbers</strong>. Fines apply for using an unregistered vessel. An unsafe vessel should not be re-registered.</td></tr>
+        <tr><th>Transfer of operator</th><td>Both seller and purchaser complete the change form and lodge it with MAST and the fee <strong>within 14 days</strong>.</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="warn"><span class="klab">Transfer declaration</span>
+      <p>On transfer, both parties must declare the vessel won't endanger anyone through: its <strong>structural condition</strong>; exceeding the manufacturer's or Australian Builders Plate <strong>engine power rating</strong>; exceeding the ABP <strong>engine mass</strong>; or the absence or poor condition of <strong>reserve buoyancy</strong> materials.</p>
+    </div>
+
+    <h3>Moorings</h3>
+    <ul>
+      <li>Apply on an <strong>Application for Registration of Mooring</strong> form; MAST must approve it <strong>before the mooring is laid</strong>. Use a recognised mooring contractor.</li>
+      <li>The buoy must be a <strong>conspicuous colour, no less than 200 mm vertical diameter</strong>, with the permit number marked <strong>above the waterline</strong>.</li>
+      <li>Every part of the mooring must be <strong>lifted and inspected at least once every two years</strong> — MAST recommends more often.</li>
+      <li>Buying an existing mooring: check with MAST that it's registered and suitable for your boat's length and design; lodge the change of ownership <strong>within 14 days</strong>. A permit <strong>issued after 1 January 2014 cannot be transferred</strong>.</li>
+      <li>Putting a <strong>larger vessel</strong> on a mooring requires a fresh application — the site may be re-inspected for safe swinging room.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="sec" id="s-cold" data-title="Cold water immersion">
+  <button class="sechead" type="button"><span class="idx">03</span><h2>Cold water immersion</h2><span class="pages">p. 11</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">The 1 : 10 : 1 principle</span>
+      <ul>
+        <li><strong>1 minute — cold shock.</strong> Breathing rate spikes uncontrollably and you can inhale water; the shock can trigger a heart attack.</li>
+        <li><strong>10 minutes — cold incapacitation.</strong> Blood vessels in the arms and legs constrict, causing <em>swim failure</em>: you can't wave for help or grab a throw-ring. A life jacket is what stops this becoming a drowning.</li>
+        <li><strong>1 hour — hypothermia.</strong> Body core below <strong>35&deg;C</strong> (normal ≈ 36.5&deg;C) brings uncontrolled shivering and mental confusion, then unconsciousness, then death.</li>
+      </ul>
+    </div>
+
+    <h3>The facts</h3>
+    <ul>
+      <li>Tasmanian sea temperatures run <strong>8&deg;C in winter to 18&deg;C in summer</strong>. Inland waters are colder: <strong>2&deg;C to 17&deg;C</strong>.</li>
+      <li>Drowning risk increases <strong>nearly five times</strong> below 15&deg;C.</li>
+      <li>Up to <strong>60% of cold-water fatalities happen in the first 15 minutes</strong> — before the core is anywhere near hypothermic.</li>
+      <li>Cold water carries heat away from the body <strong>25 times faster</strong> than air at the same temperature.</li>
+    </ul>
+
+    <h3>Functional &amp; survival times</h3>
+    <p>Based on a 40-year-old male of medium build in light seas. Figures drop in heavier conditions and with fatigue.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th class="num">Sea temp</th><th class="num">T-shirt &amp; shorts<br>functional</th><th class="num">survival</th><th class="num">Light wetsuit + jacket<br>functional</th><th class="num">survival</th></tr></thead>
+      <tbody>
+        <tr><td class="num">0&deg;C</td><td class="num">1.1 h</td><td class="num">2.3 h</td><td class="num">1.8 h</td><td class="num">3.6 h</td></tr>
+        <tr><td class="num">4&deg;C</td><td class="num">1.4 h</td><td class="num">2.9 h</td><td class="num">2.7 h</td><td class="num">4.8 h</td></tr>
+        <tr><td class="num">8&deg;C</td><td class="num">2.0 h</td><td class="num">3.9 h</td><td class="num">4.3 h</td><td class="num">7.2 h</td></tr>
+        <tr><td class="num">12&deg;C</td><td class="num">3.5 h</td><td class="num">6.1 h</td><td class="num">8.1 h</td><td class="num">12.2 h</td></tr>
+        <tr><td class="num">16&deg;C</td><td class="num">7.6 h</td><td class="num">11.6 h</td><td class="num">16.8 h</td><td class="num">23.5 h</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rec">Golden rule when moving about the boat: <strong>one hand for the boat, one hand for you.</strong></p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="sec" id="s-trip" data-title="Trip preparation &amp; weather">
+  <button class="sechead" type="button"><span class="idx">04</span><h2>Trip preparation &amp; weather</h2><span class="pages">pp. 16–20</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Before you leave home</h3>
+    <ul>
+      <li>Tell a <strong>responsible person</strong> where you're going, when you'll return, and <strong>how many are on board</strong>.</li>
+      <li>Know your boat's capabilities and that it suits the conditions and the trip.</li>
+      <li>Be familiar with the area; <strong>seek local knowledge</strong>.</li>
+      <li>Check the <strong>weather</strong>, and the <strong>tide</strong> (some ramps are unusable at low tide).</li>
+      <li>Fuel rule of thumb: <strong>1/3 out, 1/3 home, 1/3 in reserve</strong>.</li>
+      <li>Carry the required safety gear for your operational area, in good condition and readily available.</li>
+      <li>Carry provisions — water, food, first aid kit — and check inflatable life jackets.</li>
+    </ul>
+
+    <h3>Once on the water</h3>
+    <ul>
+      <li>Stow gear <strong>low and near the centre</strong>; everyone seated before getting under way.</li>
+      <li>Load to a <strong>stable trim with adequate freeboard</strong>.</li>
+      <li>Brief passengers on where the safety gear is and how to use it — <strong>including life jackets</strong>.</li>
+      <li>Keep watching the weather and get updated forecasts. Your passengers are your responsibility.</li>
+    </ul>
+
+    <h3>Weather forecasts</h3>
+    <ul>
+      <li>Routine boating forecasts cover waters <strong>within 60 nautical miles of the coast</strong> and the larger inland lakes, issued <strong>twice daily</strong> by the Bureau of Meteorology at <strong>5:00 am and 4:00 pm</strong>, for <strong>nine Tasmanian coastal regions</strong>.</li>
+      <li><strong>Warnings</strong> are issued immediately whenever strong, gale, storm or hurricane force winds are expected, and <strong>repeated every six hours</strong> until conditions moderate. Wind alerts are issued for inland lakes as required.</li>
+      <li>Weather is broadcast at scheduled times (skeds) on <strong>VHF Channel 16</strong> by Tas Maritime Radio.</li>
+      <li>The <strong>BOM is the most up-to-date source</strong> — newspapers and last night's TV news are not.</li>
+    </ul>
+
+    <div class="key"><span class="klab">Wind and pressure systems</span>
+      <p>In the southern hemisphere, winds follow the isobars <strong>anti-clockwise around a high</strong> and <strong>clockwise around a low</strong>.</p>
+    </div>
+
+    <h3>Forecast terminology</h3>
+    <div class="tablewrap"><table>
+      <tbody>
+        <tr><th style="width:26%">Wind speed</th><td>The <strong>average over 10 minutes</strong>, in knots. One knot = one nautical mile per hour = <strong>1.85 km/h</strong>.</td></tr>
+        <tr><th>Gust</th><td>May be <strong>up to 40% stronger</strong> than the average — more again with land effects.</td></tr>
+        <tr><th>Squall</th><td>An abrupt, large increase in wind speed lasting minutes, then diminishing suddenly.</td></tr>
+        <tr><th>Wave height</th><td>Vertical distance from <strong>crest to trough</strong>. Forecasts quote <em>significant wave height</em> — the average of the <strong>highest one-third</strong> of waves.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>BOM marine warnings</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Warning</th><th class="num">Wind speed</th></tr></thead>
+      <tbody>
+        <tr><td>Small Craft Wind Alert (inland lakes)</td><td class="num">&gt; 20 knots</td></tr>
+        <tr><td>Strong Wind Warning</td><td class="num">25–33 knots</td></tr>
+        <tr><td>Gale Warning</td><td class="num">34–47 knots</td></tr>
+        <tr><td>Storm Warning</td><td class="num">&gt; 47 knots</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Maintenance</h3>
+    <div class="grid g2">
+      <div class="card">
+        <h4>Engine</h4>
+        <ul style="padding-left:18px">
+          <li>Service <strong>at least annually</strong> — manufacturers typically recommend a specialist service every <strong>12 months</strong> even with light use. Heavy use: change gearbox oil every <strong>3 months</strong>.</li>
+          <li>Inspect the fuel system: tank corrosion and contamination, fuel lines, priming bulbs, connections.</li>
+          <li>Replace old fuel with new after any period of inactivity.</li>
+          <li>Battery charged, connections clean and tight, secured in brackets.</li>
+          <li><strong>Flush the motor</strong> regularly.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Spares to carry</h4>
+        <ul style="padding-left:18px">
+          <li>Engine manual, spare fuses</li>
+          <li>Spark plugs and plug spanner</li>
+          <li>Screwdrivers (Phillips &amp; flathead), knife, pliers, shifting spanner</li>
+          <li>Penetrating fluid and spare oil</li>
+          <li>Shear pin and split pins</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Trailer</h4>
+    <p>More damage happens to boats <strong>on trailers than in the water</strong>. Check wheels and bearings (seawater ruins them fast), tyre pressure and wear, brakes, rollers and cables, winch cable condition, the coupling, and the <strong>stop and indicator lights</strong> every time.</p>
+
+    <h3>Children on board</h3>
+    <ul>
+      <li>A <strong>well-fitting</strong> life jacket suited to the area of operation, with a <strong>crotch strap</strong> so they can't slip out.</li>
+      <li>Teach them to swim and to practise the <strong>HELP</strong> (Heat Escape Lessening Posture) and <strong>huddle</strong> positions.</li>
+      <li>Show them where the safety gear is and how to use it.</li>
+      <li>Teach the dangers of overloading, how to board, weight distribution — and to <strong>stay with the boat</strong> if it capsizes.</li>
+    </ul>
+  </div>
+</section>
+<!-- ============ 05 ============ -->
+<section class="sec" id="s-load" data-title="Launching, capacity &amp; buoyancy">
+  <button class="sechead" type="button"><span class="idx">05</span><h2>Launching, capacity &amp; buoyancy</h2><span class="pages">pp. 21–24</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Ramp etiquette — launching</h3>
+    <ul>
+      <li>Prepare in the <strong>car park, not on the ramp</strong>: remove trailer lights and tie-down straps there. <strong>Check the bungs are in.</strong></li>
+      <li>Tie a <strong>painter</strong> to the bow so you can control the boat as it comes off the trailer.</li>
+      <li>Check the state of tide and the condition of the ramp <em>before</em> reversing down.</li>
+    </ul>
+    <h3>Ramp etiquette — retrieving</h3>
+    <ul>
+      <li>Organise berthing lines and fenders first; someone minds the boat while the trailer is fetched.</li>
+      <li>Run the <strong>winch cable out and hook it at the back of the trailer before reversing</strong> down.</li>
+      <li>Don't reverse too far — many ramps are unsuitable at low tide.</li>
+      <li><strong>Raise the outboard before winching on.</strong> Connect the safety chain once the boat is positioned.</li>
+      <li>Drive clear of the ramp, <em>then</em> remove bungs, fit straps and prepare for the road.</li>
+      <li>Wash the boat and flush the outboard. <strong>Tell the person who has your trip plan that you're back.</strong></li>
+    </ul>
+
+    <h3>Overloading</h3>
+    <div class="key"><span class="klab">Exam point</span>
+      <p>Overloading is <strong>one of the easiest ways to capsize</strong>, contributes greatly to boating fatalities, and is the <strong>greatest cause of boating accidents</strong>.</p>
+    </div>
+    <ul>
+      <li>Store heavy items <strong>low and central</strong> where they cannot move.</li>
+      <li>Distribute weight — <strong>including passengers</strong> — evenly.</li>
+      <li><strong>Reduce the number of people</strong> to compensate for extra fuel, nets, pots and gear.</li>
+      <li>Never stow gear where it blocks access to safety items.</li>
+    </ul>
+
+    <h3>Capacity labels</h3>
+    <p>A capacity label states how many people the boat can safely carry <strong>in fair weather in smooth waters</strong>, and must be fitted <strong>near the control area where the operator can see it at all times</strong>. Four types exist: powered boats under 6&nbsp;m; inflatable powered boats; powered boats 6&nbsp;m and over; and powered boats with flybridges.</p>
+    <p>A boat's <strong>Australian Builders Plate</strong> — required on all new boats manufactured after <strong>July 2006</strong> — can be substituted for a capacity label.</p>
+
+    <div class="tablewrap"><table>
+      <caption>Capacity assessment — powered boats under 6 metres</caption>
+      <thead><tr><th class="num">Length</th><th class="num">Max persons</th><th class="num">Max permissible weight</th></tr></thead>
+      <tbody>
+        <tr><td class="num">Up to 3.0 m</td><td class="num">2</td><td class="num">180 kg</td></tr>
+        <tr><td class="num">3.0 – 3.49 m</td><td class="num">3</td><td class="num">270 kg</td></tr>
+        <tr><td class="num">3.5 – 4.49 m</td><td class="num">4</td><td class="num">360 kg</td></tr>
+        <tr><td class="num">4.5 – 4.99 m</td><td class="num">5</td><td class="num">450 kg</td></tr>
+        <tr><td class="num">5.0 – 5.49 m</td><td class="num">6</td><td class="num">540 kg</td></tr>
+        <tr><td class="num">5.5 – 5.99 m</td><td class="num">7</td><td class="num">630 kg</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rec">Maximum permissible weight covers <strong>persons and equipment</strong>.</p>
+
+    <div class="tablewrap"><table>
+      <caption>Capacity assessment — powered boats 6 metres and over (max persons by beam)</caption>
+      <thead><tr><th class="num">Length</th><th class="num">2.5 m</th><th class="num">3 m</th><th class="num">3.5 m</th><th class="num">4 m</th><th class="num">4.5 m</th><th class="num">5 m</th></tr></thead>
+      <tbody>
+        <tr><td class="num">6 m</td><td class="num">7</td><td class="num">7</td><td class="num">8</td><td class="num">9</td><td class="num">9</td><td class="num">10</td></tr>
+        <tr><td class="num">7 m</td><td class="num">8</td><td class="num">9</td><td class="num">9</td><td class="num">10</td><td class="num">11</td><td class="num">11</td></tr>
+        <tr><td class="num">8 m</td><td class="num">9</td><td class="num">10</td><td class="num">11</td><td class="num">12</td><td class="num">12</td><td class="num">13</td></tr>
+        <tr><td class="num">9 m</td><td class="num">10</td><td class="num">11</td><td class="num">12</td><td class="num">13</td><td class="num">14</td><td class="num">15</td></tr>
+        <tr><td class="num">10 m</td><td class="num">11</td><td class="num">12</td><td class="num">14</td><td class="num">15</td><td class="num">15</td><td class="num">16</td></tr>
+        <tr><td class="num">11 m</td><td class="num">13</td><td class="num">14</td><td class="num">15</td><td class="num">16</td><td class="num">17</td><td class="num">18</td></tr>
+        <tr><td class="num">12 m</td><td class="num">14</td><td class="num">15</td><td class="num">16</td><td class="num">18</td><td class="num">19</td><td class="num">20</td></tr>
+        <tr><td class="num">13 m</td><td class="num">15</td><td class="num">16</td><td class="num">18</td><td class="num">19</td><td class="num">20</td><td class="num">21</td></tr>
+        <tr><td class="num">14 m</td><td class="num">16</td><td class="num">18</td><td class="num">19</td><td class="num">21</td><td class="num">22</td><td class="num">23</td></tr>
+        <tr><td class="num">15 m</td><td class="num">17</td><td class="num">19</td><td class="num">21</td><td class="num">22</td><td class="num">23</td><td class="num">25</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="key"><span class="klab">How capacity is calculated</span>
+      <ul>
+        <li>Assessed at <strong>80 kg per person</strong>, plus <strong>10 kg per person</strong> for personal gear.</li>
+        <li>A child <strong>up to one year</strong> is not counted at all.</li>
+        <li>A child <strong>over 1 and under 12</strong> counts as <strong>half an adult</strong>.</li>
+        <li>These are smooth-water figures — <strong>reduce numbers</strong> in adverse conditions or on partially smooth / open waters.</li>
+        <li>For an <strong>inflatable boat you MUST use the manufacturer's</strong> nominated safe persons capacity.</li>
+        <li>The onus for safety rests with the <strong>skipper</strong> at all times.</li>
+      </ul>
+    </div>
+
+    <h3>Buoyancy</h3>
+    <p>A boat that stays afloat when swamped buys the occupants time to reach lifesaving gear and bail. If it floats even with the deck level with the water, they can climb back in. Most existing boats carry buoyancy <strong>under the floor</strong>, which often means the swamped boat floats <strong>upside down, or stern-down / bow-up</strong> — robbing occupants of access to safety gear. <strong>Ideally buoyancy is distributed so the boat floats level.</strong></p>
+    <h4>Flotation calculation (guide only)</h4>
+    <p><strong>Aluminium, GRP and steel:</strong> required flotation = 1.2 &times; (M &times; K + F) &divide; (1000 &minus; D)<br>
+    <strong>Timber:</strong> required flotation = 1.2 &times; F &divide; (1000 &minus; D)</p>
+    <p class="rec">M = mass of hull and deck · K = 0.62 aluminium, 0.375 GRP, 0.87 steel · F = mass of machinery and fittings · D = density of buoyancy material (40 kg/m&sup3;)</p>
+    <p><strong>Worked example</strong> — aluminium, M = 240 kg, F = 80 kg: 1.2 &times; (240 &times; 0.62 + 80) &divide; (1000 &minus; 40) = <strong>0.286 m&sup3;</strong> of flotation required.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="sec" id="s-areas" data-title="Operational areas">
+  <button class="sechead" type="button"><span class="idx">06</span><h2>Operational areas</h2><span class="pages">pp. 24–26</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>Tasmania's waters are divided into three operational areas. <strong>The area determines what safety equipment you must carry</strong> — this is why the definitions are examinable.</p>
+    <div class="grid g3">
+      <div class="card">
+        <h4 style="color:var(--stbd)">1 · Smooth waters</h4>
+        <p>Waters of an enclosed nature — generally <strong>all inland lakes and rivers</strong>, plus a long schedule of named bays, river mouths and harbours (Hobart, Launceston, Coles Bay, Port Arthur, Strahan, Georges Bay and many more).</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--card)">2 · Sheltered waters</h4>
+        <p>Includes smooth waters, plus all waters <strong>not exceeding 2 nautical miles seaward of land on the north and east coasts</strong> (Cape Grim eastward to South East Cape) — <em>not</em> the west coast unless specifically named.</p>
+      </div>
+      <div class="card">
+        <h4 style="color:var(--port)">3 · Coastal waters</h4>
+        <p>Everything else: all waters <strong>west of South East Cape to Cape Grim</strong>, and waters <strong>beyond 2 nm</strong> of mainland Tasmania between Cape Grim, along the north coast and south to South East Cape.</p>
+      </div>
+    </div>
+    <div class="key"><span class="klab">The one-line version</span>
+      <p><strong>Smooth</strong> = inland lakes and rivers, and named enclosed bays. <strong>Sheltered</strong> = within 2&nbsp;nm of the north and east coasts. <strong>Coastal</strong> = all other waters. Full definitions and the map are on the MAST website.</p>
+    </div>
+    <p class="rec">Named smooth-water areas include: Ansons Bay, Arthur River, Blackman Bay, Bridport, Burnie (Emu Bay), Blythe River, Cam River, Coles Bay, Devonport, Lady Barron, Forth River, Georges Bay, Grants Lagoon, Hobart, Norfolk Bay, Launceston (Tamar), Little Swanport, Musselroe Lagoon, Nubeena, Pieman River, Piper River, Pittwater, Port Arthur, Port Davey (Bathurst Harbour), Port Sorell, Scamander River, Smithton (Duck Bay), Southport Lagoon, Stanley, Strahan, Triabunna, Ulverstone and Wynyard.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="sec" id="s-gear" data-title="Safety equipment">
+  <button class="sechead" type="button"><span class="idx">07</span><h2>Safety equipment</h2><span class="pages">p. 28</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>Minimum requirements for <strong>motorised recreational vessels</strong>. Learn the shape of this table — which column adds what.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Equipment</th><th>Smooth</th><th>Sheltered</th><th>Coastal</th></tr></thead>
+      <tbody>
+        <tr><td>Anchor, rope and chain</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Bailer / bilge pump</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Life jacket for all on board (AS 4758)</td><td class="yes">Level 50 or greater</td><td class="yes">Level 100 or greater</td><td class="yes">Level 100 or greater</td></tr>
+        <tr><td>Fire extinguisher</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Oars / auxiliary propulsion (boats under 6 m)</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Flares</td><td class="rec">Recommended</td><td class="yes">2 orange + 2 red</td><td class="yes">2 orange + 2 red + 2 parachute</td></tr>
+        <tr><td><em>or</em> EVDS</td><td class="rec">Recommended</td><td class="yes">EVDS + GPS-EPIRB + VHF</td><td class="yes">EVDS + GPS-EPIRB + VHF + 2 parachute flares</td></tr>
+        <tr><td>Heaving line</td><td class="rec">Recommended</td><td class="yes">Boats over 6 m only</td><td class="yes">Required</td></tr>
+        <tr><td>Lifebuoy</td><td class="rec">Recommended</td><td class="yes">Boats over 6 m only</td><td class="yes">Required</td></tr>
+        <tr><td>Marine radio (VHF)</td><td class="rec">Recommended</td><td class="rec">Recommended</td><td class="yes">Required</td></tr>
+        <tr><td>EPIRB (GPS-enabled preferred)</td><td class="rec">Recommended</td><td class="rec">Recommended</td><td class="yes">Required</td></tr>
+        <tr><td>Radar reflector</td><td class="rec">Recommended</td><td class="rec">Recommended</td><td class="yes">Required</td></tr>
+        <tr><td>First aid kit and water</td><td class="rec">Recommended</td><td class="rec">Recommended</td><td class="yes">Required</td></tr>
+        <tr><td>Navigation lights <strong>and torch</strong> (sunset to sunrise)</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="key"><span class="klab">Read the table this way</span>
+      <ul>
+        <li><strong>Required everywhere:</strong> anchor/rope/chain, bailer, life jackets, fire extinguisher, oars or auxiliary propulsion (under 6&nbsp;m), and navigation lights and a torch from sunset to sunrise.</li>
+        <li><strong>Four rows step up only in coastal waters</strong> — marine radio, EPIRB, radar reflector, and first aid kit and water are <em>recommended</em> in smooth and sheltered water and <em>required</em> in coastal water.</li>
+        <li><strong>Heaving line and lifebuoy</strong> are recommended in smooth water, required in sheltered water <em>for boats over 6&nbsp;m</em>, and required in coastal water.</li>
+        <li><strong>Flares</strong> are recommended in smooth water and required in sheltered and coastal water, with an extra two parachute flares in coastal.</li>
+      </ul>
+      <p style="margin-bottom:0">Two separate rules sit behind that table: an <strong>EPIRB is compulsory for a vessel of any length operating beyond sheltered waters</strong>, and a <strong>marine radio is required outside sheltered waters</strong>.</p>
+    </div>
+
+    <h3>Tenders</h3>
+    <p>Operators of tenders must <strong>carry a bailer and wear a life jacket</strong>. Once a tender is used independently of its mother ship — <strong>more than 0.5 nautical miles away</strong> — it must carry the full equipment for its operational area.</p>
+
+    <h3>Fire extinguishers</h3>
+    <p><strong>All vessels with an engine MUST carry a fire extinguisher.</strong></p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Vessel length</th><th class="num">Minimum number &amp; capacity</th><th class="num">Minimum rating</th></tr></thead>
+      <tbody>
+        <tr><td>PWC</td><td class="num">One &times; 0.75 kg</td><td class="num">5BE</td></tr>
+        <tr><td>Under 8 m</td><td class="num">One &times; 0.9 kg</td><td class="num">5BE</td></tr>
+        <tr><td>8 – 12 m</td><td class="num">Two &times; 0.9 kg</td><td class="num">5BE</td></tr>
+        <tr><td>Over 12 m</td><td class="num">Three &times; 0.9 kg, <em>or</em> one 0.9 kg + one 1.5 kg</td><td class="num">5BE / 10BE</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rec">MAST recommends a <strong>fire blanket</strong> on any vessel with a stove. Elsewhere the handbook gives the recommended installed size as a <strong>20BE dry chemical</strong> minimum for outboard and inboard power boats, best located adjacent to the driver's seat or the exit.</p>
+
+    <h3>Other required items</h3>
+    <ul>
+      <li><strong>Anchor</strong> — a type specified in <strong>AS 2198</strong> "Anchors for Small Boats". Anchor size, chain diameter and rope length must be sufficient for all sea and wind conditions and depths in your intended area.</li>
+      <li><strong>Bailer</strong> — at least one solidly constructed metal or plastic bucket with <strong>2 metres of rope</strong> attached. Useful for bailing, for fighting fire, and as an emergency <strong>sea anchor</strong>.</li>
+      <li><strong>Oars / auxiliary propulsion</strong> — compulsory on vessels <strong>under 6 m</strong> as a second means of propulsion; an auxiliary motor is recommended over 6 m.</li>
+    </ul>
+
+    <h3>Lightweight craft — kayaks, canoes, SUPs</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Equipment</th><th>Smooth</th><th>Sheltered</th><th>Coastal</th></tr></thead>
+      <tbody>
+        <tr><td>Life jacket (AS 4758 Level 50 or 50S)</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td></tr>
+        <tr><td>White strobe or all-round 360&deg; light</td><td class="yes">Mandatory at night</td><td class="yes">Mandatory at night</td><td class="yes">Mandatory at night</td></tr>
+        <tr><td>Tethering device when more than 200 m offshore</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td></tr>
+        <tr><td>Bailer or bilge (unless hull permanently enclosed)</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td><td class="yes">Mandatory</td></tr>
+        <tr><td>EPIRB or PLB</td><td class="no">—</td><td class="no">—</td><td class="yes">Mandatory</td></tr>
+        <tr><td>Handheld VHF</td><td class="no">—</td><td class="no">—</td><td class="yes">Mandatory</td></tr>
+        <tr><td>Compass</td><td class="no">—</td><td class="no">—</td><td class="yes">Mandatory</td></tr>
+        <tr><td>Flares or EVDS</td><td class="no">—</td><td class="rec">Recommended for a passage paddle</td><td class="yes">Mandatory</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rec">Group concession: outside sheltered waters, if a lightweight craft travels with a powered support vessel — or three lightweight craft travel together — the flares/EVDS, EPIRB/PLB and VHF may be carried by <strong>one craft in every three</strong>, provided the others stay <strong>within 50 metres</strong> of it. A person is exempt from wearing a life jacket only when the sole purpose is <strong>riding the crest of a wave in the surf zone</strong> towards shore.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="sec" id="s-jackets" data-title="Life jackets">
+  <button class="sechead" type="button"><span class="idx">08</span><h2>Life jackets</h2><span class="pages">pp. 29–30</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">When wearing is compulsory</span>
+      <ul>
+        <li>An approved jacket must be <strong>provided for every person on board</strong>.</li>
+        <li>It must be <strong>worn</strong> in any recreational motor boat or motor-propelled tender <strong>under 6 metres, while under power</strong>.</li>
+        <li>It must be worn by <strong>children under 12</strong> in a motor boat or motor-propelled tender <strong>of any length</strong> while under power.</li>
+        <li>You are <strong>not</strong> required to wear one while inside a <strong>deckhouse, cabin or secure enclosed space</strong>.</li>
+        <li>Users of kayaks, canoes, SUPs and sit-on-tops (classed as <strong>lightweight craft</strong>) must wear <strong>AS 4758 Level 50 or Level 50 special purpose</strong>.</li>
+      </ul>
+    </div>
+
+    <h3>The three levels</h3>
+    <div class="grid g3">
+      <div class="card">
+        <h4>Level 150 / 100</h4>
+        <p>Comply with <strong>AS 4758</strong>, marked inside the garment. Offer <strong>head support</strong> and superior buoyancy, made in highly visible colours. Required for <strong>sheltered and coastal</strong> waters.</p>
+      </div>
+      <div class="card">
+        <h4>Level 50</h4>
+        <p>AS 4758, normally high-visibility vests with <strong>no head support</strong>. May be substituted for a Level 100 or 150 <strong>when operating in smooth waters</strong>.</p>
+      </div>
+      <div class="card">
+        <h4>Level 50 special purpose (50S)</h4>
+        <p>Buoyancy similar to Level 50 but <strong>does not meet the colour requirements</strong>. May be worn by <strong>kayakers, PWC riders in sheltered waters, and people being towed</strong>.</p>
+      </div>
+    </div>
+
+    <div class="warn"><span class="klab">Inflatables</span>
+      <ul>
+        <li>Must be <strong>in service to comply</strong> — owners are <strong>required by law</strong> to have them serviced per the manufacturer's recommendations. The handbook says do the owner checks <strong>at least twice a year</strong>.</li>
+        <li>Check for <strong>AS 4758 Level 150</strong> marking when buying.</li>
+        <li>MAST recommends inflatables are <strong>not worn on paddlecraft</strong> and <strong>not used by children under 12</strong>.</li>
+        <li>A <strong>crotch strap improves the performance of all life jackets</strong>.</li>
+      </ul>
+    </div>
+
+    <h3>Servicing an inflatable — the seven steps</h3>
+    <ol>
+      <li>Check for wear and damage <strong>before setting off and again before stowing</strong> — and check the jacket <strong>every time before you wear it</strong>.</li>
+      <li><strong>Inflate the bladder orally</strong> and leave overnight at constant temperature. If it loses pressure, take it to an accredited service agent — <strong>do not repair it yourself</strong>.</li>
+      <li>Deflate by inverting the black cap and pressing the valve at the top of the oral tube. Fully deflate.</li>
+      <li>Remove the CO&sub2; cylinder and <strong>weigh it — within two grams</strong> of the minimum gross weight engraved on the cylinder.</li>
+      <li>Replace the cylinder if <strong>corroded, pierced or underweight</strong>.</li>
+      <li>On auto-inflation jackets, check components are <strong>armed and in date</strong> (a green tab shows the system armed). No auto system = manual jacket.</li>
+      <li>Refit the cylinder hand-tight, repack, and ensure the <strong>manual inflation toggle is accessible</strong>.</li>
+    </ol>
+    <p class="rec">Test your jacket in a pool or salt water, fully clothed, and adjust the straps — heavy clothing does make it harder.</p>
+  </div>
+</section>
+<!-- ============ 09 ============ -->
+<section class="sec" id="s-comms" data-title="Flares, EPIRBs, EVDS &amp; radio">
+  <button class="sechead" type="button"><span class="idx">09</span><h2>Flares, EPIRBs, EVDS &amp; radio</h2><span class="pages">pp. 31–35</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Flares</h3>
+    <p>Flares must be approved to <strong>Australian Standard AS 2092</strong>. Not required in smooth waters (but recommended). Read the instructions <strong>at the start of every boating season</strong> — brands ignite differently — and make sure passengers know how too. Check expiry dates and replace out-of-date stock at a participating municipal waste station collection point.</p>
+    <div class="warn"><span class="klab">Offence</span><p>It is an offence to let off a flare <strong>except for rescue purposes or with MAST's authority</strong>. Hefty fines apply.</p></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Type</th><th>Use</th><th class="num">Visible</th><th class="num">Burn / detail</th></tr></thead>
+      <tbody>
+        <tr><td><strong style="color:var(--port)">Red hand flare</strong></td><td>Day or night; best at night</td><td class="num">10 km at sea level on a clear dark night; 20 km from the air</td><td class="num">Over 60 s at 15,000 candela</td></tr>
+        <tr><td><strong style="color:var(--card)">Orange hand smoke</strong></td><td><strong>Day only.</strong> Hold to <em>leeward</em></td><td class="num">4 km at sea level, further from aircraft</td><td class="num">More than 60 s of dense orange smoke</td></tr>
+        <tr><td><strong style="color:var(--port)">Parachute rocket flare</strong></td><td>Long range alerting</td><td class="num">15 km by day; 40 km or more by night</td><td class="num">Ejects a parachute flare at 300 m altitude; burns 40 s at 30,000 candela</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>EVDS (Electronic Visual Distress Signal)</h3>
+    <p>May be carried <strong>in lieu of the four handheld flares</strong> in sheltered and coastal waters, <em>provided</em> a <strong>GPS-EPIRB and a VHF radio</strong> are also carried. In coastal waters <strong>two parachute flares are still required</strong>. Approved products are listed on the MAST website. <strong>An EVDS is not a torch.</strong></p>
+
+    <h3>EPIRB</h3>
+    <div class="key"><span class="klab">Requirement</span><p>All boats operating <strong>beyond sheltered waters</strong> must carry an EPIRB. They are a <strong>last resort</strong> when in imminent danger — use radio and flares first.</p></div>
+    <ul>
+      <li>A compact buoyant beacon that emits continuously to satellite for <strong>at least 48 hours</strong>. The Rescue Coordination Centre in <strong>Canberra</strong> initiates the response using local rescue services.</li>
+      <li>The satellite system <strong>only recognises 406 MHz</strong> beacons. EPIRBs must conform to <strong>AS 4280.1</strong>.</li>
+      <li><strong>EPIRBs must be registered with AMSA.</strong></li>
+      <li>A <strong>406 MHz PLB is built to a different standard and cannot be substituted</strong> for an EPIRB.</li>
+      <li>Test with the test switch <strong>at least once a month</strong>. Keep it accessible; extend the aerial fully; let the beacon <strong>float free</strong> on its line; once activated <strong>leave it on</strong> until a SAR authority says otherwise.</li>
+      <li>Response may take <strong>many hours</strong> in a remote location. GPS-enabled beacons locate you far more accurately.</li>
+    </ul>
+
+    <h3>Marine radio</h3>
+    <div class="key"><span class="klab">Requirement</span><p>Any recreational vessel operating <strong>outside sheltered waters must carry a marine radio</strong>. <strong>A mobile phone is not a substitute</strong> — a radio call can be heard by other vessels nearby. (Still take the phone, in a plastic bag.)</p></div>
+    <ul>
+      <li><strong>VHF</strong> — short range, for inshore and coastal use. <strong>MF/HF</strong> — long range, for offshore and ocean cruising.</li>
+      <li>VHF is best in Tasmania: base and repeater stations cover almost the whole coastline; it isn't usually affected by ionospheric or atmospheric conditions; volunteer coast stations monitor it <strong>24 hours</strong>; shipping and commercial vessels monitor <strong>CH 16</strong>; and talk-through repeaters greatly extend range.</li>
+      <li><strong>Tas Maritime Radio monitors Channel 16 statewide, 7 am – 7 pm daily.</strong> HF coast stations monitor 2524, 4125, 6215 and 8291 kHz, 7 am – 7 pm.</li>
+      <li>Always have the radio <strong>switched on to Channel 16</strong>, the distress and calling channel, and make sure <strong>INTL (international) mode</strong> is selected.</li>
+    </ul>
+
+    <h3>The three distress signals</h3>
+    <div class="grid g3">
+      <div class="card"><h4 style="color:var(--port)">MAYDAY</h4><p>The <strong>distress</strong> signal. The vessel or person is threatened by <strong>grave and imminent danger</strong> and requires immediate assistance. Highest priority of all.</p></div>
+      <div class="card"><h4 style="color:var(--card)">PAN PAN</h4><p>The <strong>urgency</strong> signal. A very urgent message concerning the <strong>safety of the vessel or a person</strong>. Priority over everything except distress.</p></div>
+      <div class="card"><h4 style="color:var(--stbd)">S&Eacute;CURIT&Eacute;</h4><p>The <strong>safety</strong> signal (say <em>SAY-CURE-E-TAY</em>). The station is about to transmit an important <strong>navigational or weather warning</strong>.</p></div>
+    </div>
+    <p>Speak all distress, urgency and safety traffic <strong>slowly and clearly</strong>. The obligation to accept a distress call is <strong>absolute</strong> and takes priority over all other radio communications. Transmitting false or deceptive signals is <strong>strictly forbidden with extremely severe penalties</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 10 ============ -->
+<section class="sec" id="s-speed" data-title="Speed limits &amp; freestyling">
+  <button class="sechead" type="button"><span class="idx">10</span><h2>Speed limits &amp; freestyling</h2><span class="pages">p. 36</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">The two distances — learn them as a pair</span>
+      <ul>
+        <li><strong>5 knots within 60 metres</strong> of a <strong>wharf, jetty, mooring, the shoreline, or another boat</strong>.</li>
+        <li><strong>5 knots within 120 metres</strong> of a <strong>person swimming, a person diving (displaying the &ldquo;A&rdquo; flag), or a person wading</strong>.</li>
+      </ul>
+      <p style="margin-top:8px">Memory hook: <em>hard things 60, people 120.</em></p>
+    </div>
+    <ul>
+      <li><strong>On-the-spot fines</strong> can be issued.</li>
+      <li>5 knots is commonly described as a <strong>fast walking speed</strong>. <strong>A boat that is planing is exceeding 5 knots.</strong></li>
+      <li>Numerous <strong>designated 5-knot areas</strong> exist statewide, usually around popular swimming beaches. The complete list is on the MAST website.</li>
+    </ul>
+    <h3>Freestyling</h3>
+    <p><strong>Freestyling means erratic, non-directional driving</strong> that makes it difficult for others to predict the boat's course and avoid a collision — it includes <strong>wake jumping and tight turns such as donuts</strong>.</p>
+    <div class="key"><span class="klab">The 200 m rule</span>
+      <p>Motor boats, <strong>including PWC</strong>, must not operate in a freestyle manner within <strong>200 metres of a swimmer</strong>, or within <strong>200 metres of the shore if a dwelling is within 100 metres of that shoreline</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 ============ -->
+<section class="sec" id="s-nav" data-title="Tides, charts &amp; navigation">
+  <button class="sechead" type="button"><span class="idx">11</span><h2>Tides, charts &amp; navigation</h2><span class="pages">pp. 37–38</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Bad weather technique</h3>
+    <ul>
+      <li><strong>Avoid taking sea or wind on the beam</strong> — head into the wind or sea at a slight angle.</li>
+      <li>Reduce speed according to the vessel's seakeeping ability.</li>
+      <li>Wear a life jacket if the vessel is rolling heavily or waves are breaking on deck (compulsory anyway under 6&nbsp;m).</li>
+      <li>Seek shelter in the <strong>lee</strong> of an island or landfall. <strong>Do not approach a lee shore.</strong></li>
+      <li>If necessary, <strong>heave to</strong>.</li>
+    </ul>
+
+    <h3>Tides</h3>
+    <ul>
+      <li>Normally <strong>two high and two low tides each day</strong>.</li>
+      <li><strong>Ebbing (outgoing) tides make barways more dangerous.</strong></li>
+      <li>Tide must be considered when anchoring, mooring or berthing, and before launching — some ramps are unusable at very low tide.</li>
+    </ul>
+    <div class="key"><span class="klab">Chart datum — an examinable definition</span>
+      <p>The <strong>height of the tide is measured above chart datum</strong>. Chart datum is the <strong>lowest predictable level to which the tide is likely to fall</strong>, and all soundings (depths) on a chart are referenced to it.</p>
+      <p style="margin-bottom:0"><strong>Total depth of water = charted depth + predicted tide height</strong> at that time and place.</p>
+    </div>
+
+    <h3>Maps vs charts</h3>
+    <p><strong>Maps</strong> represent geographical information such as landforms and place names — <strong>never navigate from a road map</strong>. <strong>Charts</strong> are special marine maps compiled for navigation, showing detail vital for safety. Keep them up to date via the RAN Hydrographic Section's weekly <strong>&ldquo;Notice to Mariners&rdquo;</strong>; local notices also appear in newspapers, on the MAST Facebook page and website. Cruising guides are <strong>not to be used for navigation</strong>.</p>
+
+    <h3>Three kinds of navigation</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Inshore</h4><p>In sheltered waters without a chart. Common, but demands a <strong>high degree of local knowledge</strong>.</p></div>
+      <div class="card"><h4>Coastal</h4><p><strong>Within sight of land</strong>, using chart and compass. Always carry a chart or local cruising guide in unfamiliar areas.</p></div>
+      <div class="card"><h4>Ocean</h4><p>No land for reference — celestial observation and calculation, often assisted by <strong>GPS</strong>. For advanced skippers with training.</p></div>
+    </div>
+    <p><strong>Compasses:</strong> magnetic and fluxgate are the commonest types on recreational vessels, and <strong>both are subject to error from magnetic and electrical fields</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 12 ============ -->
+<section class="sec" id="s-giveway" data-title="Collision rules &amp; giving way">
+  <button class="sechead" type="button"><span class="idx">12</span><h2>Collision rules &amp; giving way</h2><span class="pages">pp. 38–40</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Lookout</h3>
+    <p>The skipper must always keep a <strong>good 360-degree lookout</strong> — a visual check <em>and</em> listening for vessels, sound signals and breaking water. Do not confuse the role of a <strong>ski observer</strong> with a lookout: when towing, you need <strong>both</strong>.</p>
+
+    <div class="warn"><span class="klab">Shared responsibility</span>
+      <p>Give way <strong>early and obviously</strong>. In a collision, <strong>all skippers involved can be held responsible</strong> — even when the give-way vessel failed to give way — because every skipper must exercise caution and take avoiding action.</p>
+    </div>
+
+    <h3>The pecking order</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>This vessel…</th><th>…must keep clear of</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Power-driven vessels</strong></td><td>Sailing vessels (under sail, not using power) · vessels fishing · vessels not under command · vessels with restricted manoeuvrability</td></tr>
+        <tr><td><strong>Sailing vessels</strong></td><td>Vessels fishing · vessels not under command · vessels with restricted manoeuvrability</td></tr>
+        <tr><td><strong>Vessels fishing</strong></td><td>Vessels not under command · vessels with restricted manoeuvrability</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rec">Also give way to <strong>licensed fishing vessels</strong> displaying special shapes and lights (trawl, net/line) and to <strong>ferries</strong> — never cross the path of an approaching ferry.</p>
+
+    <h3>The four situations</h3>
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 200 170" role="img" aria-label="Head-on: both power vessels alter course to starboard and pass port to port">
+          <defs>
+            <marker id="gwA" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker>
+            <g id="hull"><path d="M0,-20 L11,-5 L11,20 L-11,20 L-11,-5 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/><path d="M0,-15 L6,-5 L-6,-5 Z" fill="var(--ink)"/></g>
+          </defs>
+          <path d="M62 40 C62 78, 44 96, 44 132" stroke="var(--accent)" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#gwA)"/>
+          <path d="M138 130 C138 92, 156 74, 156 38" stroke="var(--accent)" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#gwA)"/>
+          <use href="#hull" x="62" y="34" transform="rotate(180 62 34)"/>
+          <use href="#hull" x="138" y="136"/>
+          <text x="100" y="90" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="var(--ink-3)">port to port</text>
+        </svg>
+        <figcaption><b>Head-on</b>Power vessels meeting head-on or nearly so <strong>both alter course to starboard</strong>, so each passes on the <strong>port side</strong> of the other.</figcaption>
+      </figure>
+
+      <figure>
+        <svg viewBox="0 0 200 170" role="img" aria-label="Crossing: the vessel with the other on its starboard side gives way">
+          <path d="M186 46 L96 46" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <path d="M56 118 L56 66" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <path d="M70 122 C104 116, 122 96, 130 68" stroke="var(--accent)" stroke-width="2.2" fill="none" marker-end="url(#gwA)"/>
+          <use href="#hull" x="56" y="124"/>
+          <use href="#hull" x="150" y="46" transform="rotate(-90 150 46)"/>
+          <text x="150" y="18" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--stbd)">STAND ON</text>
+          <text x="56" y="162" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--accent)">GIVE WAY</text>
+        </svg>
+        <figcaption><b>Crossing</b>The boat that has the other <strong>on its own starboard side</strong> keeps out of the way — and must <strong>avoid crossing ahead</strong> of the other boat.</figcaption>
+      </figure>
+
+      <figure>
+        <svg viewBox="0 0 200 170" role="img" aria-label="Overtaking: the overtaking vessel keeps clear regardless of type">
+          <use href="#hull" x="88" y="44"/>
+          <use href="#hull" x="88" y="128"/>
+          <path d="M106 128 C146 120, 152 78, 128 46" stroke="var(--accent)" stroke-width="2.2" fill="none" marker-end="url(#gwA)"/>
+          <text x="88" y="14" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--stbd)">STAND ON</text>
+          <text x="76" y="164" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--accent)">GIVE WAY</text>
+        </svg>
+        <figcaption><b>Overtaking</b><strong>Any</strong> boat overtaking another — sail or power — keeps out of the way of the boat being overtaken. Pass either side, only when safe, and keep well clear.</figcaption>
+      </figure>
+
+      <figure>
+        <svg viewBox="0 0 200 170" role="img" aria-label="Power keeps clear of sail and rowing boats">
+          <g transform="translate(62,58)">
+            <path d="M-20,24 L20,24 L14,38 L-14,38 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M-2,-30 L-2,20 L-25,20 Z" fill="var(--surface-3)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M3,-27 L3,20 L20,20 Z" fill="var(--surface-3)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+          </g>
+          <text x="62" y="118" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--stbd)">SAIL</text>
+          <use href="#hull" x="150" y="112"/>
+          <text x="150" y="150" text-anchor="middle" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--accent)">POWER</text>
+          <path d="M136 98 C124 66, 106 52, 92 44" stroke="var(--accent)" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#gwA)"/>
+        </svg>
+        <figcaption><b>Power &amp; sail</b>Power-driven boats keep out of the way of <strong>sailing vessels and rowing boats</strong> — but a sailing vessel <strong>using its engine counts as power-driven</strong>.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Sailing vessels meeting each other</h3>
+    <ul>
+      <li><strong>Wind on different sides:</strong> the boat with the wind on its <strong>port side</strong> keeps out of the way.</li>
+      <li><strong>Wind on the same side:</strong> the boat to <strong>windward</strong> keeps out of the way of the boat to <strong>leeward</strong>.</li>
+    </ul>
+
+    <h3>Tasman Bridge (Hobart) — special rules</h3>
+    <ul>
+      <li>Only vessels <strong>over 25 m</strong>, or tugs, may use the <strong>main navigation span</strong>, and only with permission from TasPorts' VTS.</li>
+      <li>Vessels <strong>15–25 m</strong> may transit a <strong>secondary span</strong>: the <strong>east span upstream</strong>, the <strong>west span downstream</strong>.</li>
+      <li><strong>All other vessels use the other spans.</strong></li>
+      <li>Every vessel — commercial or recreational, motor or sail — must <strong>give way to ocean-going ships under the command of a pilot</strong>, which display international code flag <strong>&ldquo;H&rdquo;</strong> (red and white, vertically divided).</li>
+      <li>A vessel intending to pass under the main span signals with a <strong>long, 10-second horn blast</strong>. Shipping movements are published in daily newspapers.</li>
+    </ul>
+
+    <h3>Pilotage areas &amp; seaplanes</h3>
+    <p>Large ships <strong>cannot alter course or speed quickly</strong>, their draft restricts them to a specific course, and small craft are hard to see from the bridge. Ships regularly entering port may be <strong>exempt from using a pilot</strong> but still have right of way over all other craft — they display an <strong>all-white flag</strong> to show they are under an exempt master.</p>
+    <p><strong>Seaplanes</strong> on the water are treated as any other vessel and their pilots hold marine licences. Avoid sudden changes of direction that might confuse a pilot or obstruct the seaplane's path — aircraft are <strong>not always as manoeuvrable</strong> as other vessels.</p>
+  </div>
+</section>
+<!-- ============ 13 ============ -->
+<section class="sec" id="s-marks" data-title="Navigation marks">
+  <button class="sechead" type="button"><span class="idx">13</span><h2>Navigation marks</h2><span class="pages">pp. 41–44</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>Navigation marks are the road signs of the waterway. Colour, <strong>topmark shape</strong> and <strong>light character</strong> together identify every mark — learn all three for each.</p>
+
+    <h3>Lateral marks — port &amp; starboard</h3>
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="Port hand mark: red can shape">
+          <rect x="26" y="8" width="28" height="24" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="30" y="42" width="20" height="72" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M18 142 L22 114 L58 114 L62 142 Z" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Port hand mark</b>Painted <strong>red</strong>, with a <strong>can-shaped</strong> topmark or buoy.<span class="lightchar">Light: flashing RED — Q · Fl · LFl · Gp Fl</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="Starboard hand mark: green cone shape">
+          <path d="M40 6 L54 32 L26 32 Z" fill="var(--stbd)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="30" y="42" width="20" height="72" fill="var(--stbd)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M20 142 L24 114 L56 114 L60 142 Z" fill="var(--stbd)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Starboard hand mark</b>Painted <strong>green</strong>, with a <strong>cone-shaped</strong> topmark or buoy.<span class="lightchar">Light: flashing GREEN — Q · Fl · LFl · Gp Fl</span></figcaption>
+      </figure>
+      <figure style="display:flex;flex-direction:column;justify-content:center">
+        <svg viewBox="0 0 150 110" role="img" aria-label="Pass between a paired port and starboard mark">
+          <rect x="6" y="14" width="20" height="18" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M134 12 L144 32 L124 32 Z" fill="var(--stbd)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M75 100 L75 40" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arm)"/>
+          <defs><marker id="arm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs>
+          <text x="75" y="60" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="var(--ink-3)">go between</text>
+        </svg>
+        <figcaption><b>Paired marks</b>When a port and starboard mark are placed near each other, <strong>you travel between the two of them</strong>.</figcaption>
+      </figure>
+    </div>
+
+    <div class="key"><span class="klab">The coming-in and going-out rule</span>
+      <ul>
+        <li><strong>Entering harbour</strong> (coming in from sea): pass the <strong>red port mark on your port (left) side</strong> and the <strong>green starboard mark on your starboard (right) side</strong>.</li>
+        <li><strong>Leaving harbour</strong>: the reverse — red on your <strong>starboard</strong>, green on your <strong>port</strong>.</li>
+      </ul>
+      <p style="margin-bottom:0">So heading <strong>up a river from the sea, green markers go on your starboard side</strong>. Single lateral marks aren't always paired — the safe side to pass is decided by <strong>your direction of travel to or from the sea</strong>.</p>
+    </div>
+
+    <h3>Cardinal marks</h3>
+    <p>Cardinal marks say that <strong>deeper water lies in that compass direction away from the danger</strong> — a reef or shallow patch. Read the <strong>topmark cones</strong>: north points up, south points down, east is base-to-base (a diamond of space between), west is point-to-point (a wine glass).</p>
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="North cardinal mark">
+          <polygon points="40,6 50,24 30,24" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><polygon points="40,26 50,44 30,44" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="43" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><rect x="28" y="97" width="24" height="43" fill="var(--card-fill)"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>North</b>Cones <strong>both up</strong>. Black over yellow. Safe water lies <strong>north</strong> of the mark.<span class="lightchar">VQ, or Q (continuous)</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="East cardinal mark">
+          <polygon points="40,6 50,24 30,24" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><polygon points="30,26 50,26 40,44" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="29" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><rect x="28" y="83" width="24" height="28" fill="var(--card-fill)"/><rect x="28" y="111" width="24" height="29" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>East</b>Cones <strong>base to base</strong>. Black–yellow–black. Safe water lies <strong>east</strong>.<span class="lightchar">VQ(3) 5s · Q(3) 10s</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="South cardinal mark">
+          <polygon points="30,6 50,6 40,24" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><polygon points="30,26 50,26 40,44" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="43" fill="var(--card-fill)"/><rect x="28" y="97" width="24" height="43" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>South</b>Cones <strong>both down</strong>. Yellow over black. Safe water lies <strong>south</strong>.<span class="lightchar">VQ(6)+LFl 10s · Q(6)+LFl 10s</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="West cardinal mark">
+          <polygon points="30,6 50,6 40,24" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><polygon points="40,26 50,44 30,44" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="29" fill="var(--card-fill)"/><rect x="28" y="83" width="24" height="28" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><rect x="28" y="111" width="24" height="29" fill="var(--card-fill)"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>West</b>Cones <strong>point to point</strong> (wine glass). Yellow–black–yellow. Safe water lies <strong>west</strong>.<span class="lightchar">VQ(9) 10s · Q(9) 15s</span></figcaption>
+      </figure>
+    </div>
+    <p class="rec">Memory hook for the light groups: think of a clock face — <strong>East = 3 flashes</strong>, <strong>South = 6</strong> (plus a long flash so you can't confuse it with west), <strong>West = 9</strong>, <strong>North = continuous</strong> (12).</p>
+
+    <h3>The other marks</h3>
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="Isolated danger mark">
+          <circle cx="40" cy="14" r="9" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><circle cx="40" cy="36" r="9" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="20" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/><rect x="28" y="74" width="24" height="22" fill="var(--port)"/><rect x="28" y="96" width="24" height="44" fill="var(--black)" stroke="var(--markline)" stroke-width="1.2"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Isolated danger</b>Two <strong>black balls</strong>, black with red band. Marks a danger of <strong>limited extent with navigable water all around</strong>. Pass on <strong>any side, but not too close</strong>.<span class="lightchar">White, Group Flashing 2</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="Safe water mark">
+          <circle cx="40" cy="22" r="12" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="28" y="54" width="24" height="86" fill="var(--white)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="28" y="54" width="8" height="86" fill="var(--port)"/><rect x="44" y="54" width="8" height="86" fill="var(--port)"/>
+          <rect x="28" y="54" width="24" height="86" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Safe water</b>Red and white vertical stripes, single <strong>red ball</strong> topmark. <strong>Not common in Tasmania</strong>; may mark areas for commercial shipping. Pass on <strong>any side</strong>.<span class="lightchar">White — Isophase · Occulting · LFl 10s</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 80 150" width="80" height="150" role="img" aria-label="Special mark">
+          <path d="M28 6 L52 30 M52 6 L28 30" stroke="var(--card-fill)" stroke-width="7" stroke-linecap="round"/>
+          <rect x="30" y="42" width="20" height="72" fill="var(--card-fill)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M20 142 L24 114 L56 114 L60 142 Z" fill="var(--card-fill)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Special mark</b><strong>Yellow</strong>, yellow <strong>X</strong> topmark. Marks tide poles, spoil grounds, underwater pipes — and most commonly in Tasmania, <strong>fish farm boundaries</strong> (cages, submerged lines, oyster racks).<span class="lightchar">Yellow light, when lit</span></figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 130 150" role="img" aria-label="Two lead marks in transit, apexes vertically aligned">
+          <path d="M65 8 L65 146" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <path d="M65 20 L81 50 L49 50 Z" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="63" y="50" width="4" height="46" fill="var(--ink-2)"/>
+          <path d="M65 62 L86 96 L44 96 Z" fill="var(--port)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="63" y="96" width="4" height="44" fill="var(--ink-2)"/>
+          <text x="65" y="14" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="var(--ink-3)">in transit</text>
+        </svg>
+        <figcaption><b>Lead marks</b>Two separate aids — one in the <strong>foreground, one further back on shore</strong>. Manoeuvre until the <strong>apex of each triangle aligns</strong> and you are on the correct course. May be day marks or lit.</figcaption>
+      </figure>
+    </div>
+
+    <div class="warn"><span class="klab">Two hazards to remember</span>
+      <ul>
+        <li><strong>Overhead power lines</strong> — clearance heights vary with water level and are usually given above <strong>MHWS (Mean High Water Spring)</strong>, the average of very high tides. Clearance <strong>reduces during king tides or floods</strong>. Know your mast height; take extra care launching and retrieving.</li>
+        <li><strong>Submarine cables</strong> — <strong>anchoring is prohibited</strong> near them. If your anchor snags near one of these signs, <strong>do not retrieve it — cut the line</strong>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14 ============ -->
+<section class="sec" id="s-lights" data-title="Navigation lights">
+  <button class="sechead" type="button"><span class="idx">14</span><h2>Navigation lights</h2><span class="pages">pp. 45–46</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">When</span>
+      <p>All vessels operating <strong>from sunset to sunrise</strong>, whether <strong>at anchor or under way</strong>, must carry and exhibit the correct lights — and lights must also be shown <strong>during daylight in restricted visibility</strong>. A vessel is <em>under way</em> when it is <strong>not anchored, moored or tied to the shore</strong>.</p>
+    </div>
+
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 150 180" role="img" aria-label="Sidelights and stern light arrangement viewed from above">
+          <path d="M75,14 L104,58 L104,150 L46,150 L46,58 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+          <circle cx="49" cy="60" r="9" fill="var(--port)"/><circle cx="101" cy="60" r="9" fill="var(--stbd)"/>
+          <circle cx="75" cy="150" r="9" fill="var(--white)" stroke="var(--ink)" stroke-width="1.5"/>
+          <text x="24" y="52" font-size="12" font-family="IBM Plex Mono, monospace" font-weight="600" fill="var(--port)">RED</text>
+          <text x="108" y="52" font-size="12" font-family="IBM Plex Mono, monospace" font-weight="600" fill="var(--stbd)">GRN</text>
+          <text x="75" y="174" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" font-weight="600" fill="var(--ink-2)">WHITE</text>
+          <text x="75" y="100" text-anchor="middle" font-size="11" font-family="IBM Plex Mono, monospace" fill="var(--ink-3)">bow</text>
+        </svg>
+        <figcaption><b>The basic set</b><strong>Red to port, green to starboard</strong>, white astern. Port = left = red — the same pairing as the port lateral mark.</figcaption>
+      </figure>
+      <div class="card" style="text-align:left">
+        <h4>Power-driven, under 12 m, under way</h4>
+        <p>Either <strong>a masthead light, sidelights and a sternlight</strong>; <em>or</em> <strong>an all-round white light (visible 360&deg;) plus sidelights</strong>.</p>
+        <h4>Power-driven, under 7 m, max speed ≤ 7 knots</h4>
+        <p>May exhibit <strong>an all-round white light only</strong> — and, if practicable, also sidelights.</p>
+        <h4>At anchor, under 50 m</h4>
+        <p><strong>An all-round white light.</strong> Remember anchoring in narrow channels and obstructing traffic is prohibited.</p>
+      </div>
+      <div class="card" style="text-align:left">
+        <h4>Sailing vessels under 7 m</h4>
+        <p>As a minimum, <strong>a torch or lantern showing a white light</strong>, ready to display in time to prevent collision.</p>
+        <h4>Sailing vessels 7 m and over</h4>
+        <p><strong>Sidelights and a sternlight</strong> when under way.</p>
+        <h4>Sail under engine</h4>
+        <p>Counts as a <strong>power-driven vessel</strong> and MUST display the same lights as one.</p>
+        <h4>Kayaks, canoes, lightweight craft</h4>
+        <p><strong>All-round light or white strobe light.</strong></p>
+      </div>
+    </div>
+
+    <div class="key"><span class="klab">Drifting</span>
+      <p>A drifting vessel must show <strong>the same lights as if it were still making way</strong>. A drifting power-driven vessel still shows its white light.</p>
+    </div>
+
+    <h3>Restricted manoeuvrability</h3>
+    <ul>
+      <li><strong>Three all-round lights in a vertical line</strong> — highest and lowest <strong>red</strong>, middle <strong>white</strong>.</li>
+      <li><strong>Three shapes in a vertical line</strong> — highest and lowest <strong>balls</strong>, middle a <strong>diamond</strong>.</li>
+      <li>If <strong>making way</strong> as well, add a masthead light, sidelights and a stern light.</li>
+      <li>Typical operations: fishing and, in particular, <strong>dredging</strong>, which occurs on several Tasmanian waterways.</li>
+    </ul>
+
+    <h3>Night operating points</h3>
+    <ul>
+      <li><strong>Background lighting on shore causes confusion.</strong></li>
+      <li><strong>All vessels are required to show some form of lighting</strong> — but note that some vessels moored in approved mooring areas and oyster leases <strong>may not be lit</strong>.</li>
+      <li>A <strong>safe speed is a speed at which sufficient action can be taken in time</strong>.</li>
+      <li>Spotlights may identify a specific hazard, but only at <strong>very slow speed</strong> and without affecting others. Lighting the water directly ahead <strong>destroys night vision</strong> for you and everyone else. Slow down and keep a good lookout.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 15 ============ -->
+<section class="sec" id="s-signals" data-title="Sound signals &amp; flags">
+  <button class="sechead" type="button"><span class="idx">15</span><h2>Sound signals &amp; flags</h2><span class="pages">pp. 46–47</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>Sound signals tell other vessels <strong>what you are about to do</strong>, and apply when vessels are <strong>in sight of one another</strong>.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th class="num">Signal</th><th>Meaning</th><th>Hook</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1 short blast</td><td>I am altering course to <strong>starboard</strong></td><td class="rec"><em>One</em> short, I go <em>right</em></td></tr>
+        <tr><td class="num">2 short blasts</td><td>I am altering course to <strong>port</strong></td><td class="rec"><em>Two</em> shorts, I go <em>to port</em></td></tr>
+        <tr><td class="num">3 short blasts</td><td>I am operating engines <strong>astern</strong> (stopping)</td><td class="rec"><em>Three</em> shorts, I&rsquo;m in re&shy;verse</td></tr>
+        <tr><td class="num">5 or more short blasts</td><td>I am <strong>unsure of your intentions</strong> and doubt you are taking sufficient action to avoid collision</td><td class="rec">The &ldquo;what on earth are you doing?&rdquo; signal</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Flags</h3>
+    <div class="figrow">
+      <figure>
+        <svg viewBox="0 0 140 92" role="img" aria-label="International Code Flag A, blue and white vertically divided with swallow tail">
+          <rect x="6" y="10" width="58" height="72" fill="var(--white)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M64 10 L134 10 L112 46 L134 82 L64 82 Z" fill="#1560B8" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Code Flag &ldquo;A&rdquo; — diver below</b><strong>Blue and white, vertically divided.</strong> Boats must not exceed <strong>5 knots within 120 m</strong> of it. May be flown from an anchored vessel, a buoy or dive float, or from shore, and must be <strong>visible 360&deg;</strong>. Minimum size <strong>500 mm &times; 400 mm</strong>.</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 140 92" role="img" aria-label="International Code Flag H, red and white vertically divided">
+          <rect x="6" y="10" width="64" height="72" fill="var(--white)" stroke="var(--ink)" stroke-width="1.5"/>
+          <rect x="70" y="10" width="64" height="72" fill="#D6262A" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>Code Flag &ldquo;H&rdquo; — pilot on board</b><strong>Red and white, vertically divided.</strong> Flown when a ship is approaching its berth under the control of a pilot. The recreational skipper must <strong>keep clear at all times</strong>.</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 140 92" role="img" aria-label="Plain white flag">
+          <rect x="6" y="10" width="128" height="72" fill="var(--white)" stroke="var(--ink)" stroke-width="1.5"/>
+        </svg>
+        <figcaption><b>All-white flag — exempt master</b>A ship exempt from using a pilot, but which <strong>still has right of way over all other craft</strong>.</figcaption>
+      </figure>
+    </div>
+    <p class="rec">Watch the trap in the knowledge tests: <strong>blue</strong> and white = diver below (A); <strong>red</strong> and white = pilot on board (H).</p>
+  </div>
+</section>
+
+<!-- ============ 16 ============ -->
+<section class="sec" id="s-bars" data-title="Crossing bars">
+  <button class="sechead" type="button"><span class="idx">16</span><h2>Crossing bars</h2><span class="pages">pp. 47–48</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>A <strong>bar</strong> is a shallow sandbar, often formed where rivers, creeks or harbours meet the sea. Shallow water, moving sandbars and fast-flowing tides make bars <strong>dangerous and only suitable for experienced operators</strong>. Remember that <strong>ebbing (outgoing) tides make barways more dangerous</strong>.</p>
+    <p class="rec">Tasmanian barways: Macquarie Harbour, Pieman River, Pipers River, Bridport, Musselroe Bay, Ansons Bay, St Helens, Scamander, Little Swanport, Swanwick, Orford, Marion Narrows and Cremorne. Take extreme caution at north-west and west coast river entrances too.</p>
+
+    <h3>Preparing to cross</h3>
+    <ul>
+      <li>Check <strong>tide tables and weather</strong>; observe the bar; <strong>talk to the locals</strong>.</li>
+      <li>Be prepared to <strong>cancel or delay</strong> if conditions aren't suitable.</li>
+      <li>Check the vessel is <strong>seaworthy and able to take impact</strong> from waves.</li>
+      <li>Everyone on board <strong>wearing life jackets</strong>. Secure all equipment. Brief the crew on the dangers.</li>
+    </ul>
+
+    <div class="grid g2">
+      <div class="card">
+        <h4>Going out across the bar</h4>
+        <p class="rec">Do not hit waves at high speed — an airborne vessel causes damage and injury.</p>
+        <ol style="padding-left:19px">
+          <li><strong>Idle</strong> towards the breaking waves, watching for lulls.</li>
+          <li>If a <strong>flat spot</strong> occurs, speed up and run through it.</li>
+          <li>If the wave keeps rolling in, motor to the break zone.</li>
+          <li><strong>Gently accelerate</strong> over the first part of the broken wave.</li>
+          <li>Apply more power and run to the next wave, heading for the <strong>lowest part (the saddle)</strong> — the last part to break.</li>
+          <li><strong>Back off the power just before</strong> meeting the next swell.</li>
+          <li>Pass slowly through the wave, then accelerate to the next.</li>
+          <li>Repeat until through. <strong>Remain confident — never change your mind and turn around inside the break.</strong></li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Coming in across the bar</h4>
+        <ol style="padding-left:19px">
+          <li>Approach the break zone and pick the spot with the <strong>least activity</strong>.</li>
+          <li><strong>Keep any leads in transit</strong> — breakers may obscure your view of the entrance.</li>
+          <li>Choose a set of waves suitable for entry.</li>
+          <li>Position on the <strong>back of the swell</strong> and hold speed: <strong>don't overtake the wave and run down its face</strong>, and <strong>stay ahead of any breaker behind you</strong>.</li>
+          <li>When the wave ahead has broken, <strong>accelerate through the white water</strong>.</li>
+          <li>Beware <strong>steep pressure waves bouncing back</strong> off the entrance or shore.</li>
+          <li>Adjust speed to counter pressure waves or outgoing current.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ 17 ============ -->
+<section class="sec" id="s-handling" data-title="Vessel handling, anchoring &amp; knots">
+  <button class="sechead" type="button"><span class="idx">17</span><h2>Vessel handling, anchoring &amp; knots</h2><span class="pages">pp. 49–51</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Three definitions the examiner likes</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Trim</h4><p>The <strong>balance of the boat fore and aft</strong>. Affects handling and seakeeping. Influenced by load distribution, the <strong>angle of the motor leg</strong>, and speed.</p></div>
+      <div class="card"><h4>Freeboard</h4><p>The distance from the <strong>gunwale (deck level) to the water</strong>. More load means less freeboard and greater potential to be <strong>swamped</strong>.</p></div>
+      <div class="card"><h4>Stability</h4><p>How easily the vessel <strong>heels and how quickly it returns upright</strong>. Preserve it by stowing gear <strong>securely and low</strong> and bailing water out of the bilge.</p></div>
+    </div>
+
+    <h3>Berthing alongside</h3>
+    <ul>
+      <li>Place <strong>fenders in advance</strong> on the side that will lie against the berth.</li>
+      <li><strong>Preferably approach into the wind and/or current</strong> — it is easier to apply ahead power than astern power to oppose wind and tide.</li>
+      <li><strong>Make a slow approach.</strong> Better to be cautious.</li>
+      <li>Secure <strong>bow and stern before stopping the engine</strong>. Set line lengths to suit the tidal range if leaving the boat for hours, and use <strong>spring lines</strong>.</li>
+      <li>Certain places may not be used for unattended boats — these are marked with <strong>yellow paint</strong>.</li>
+    </ul>
+
+    <h3>Leaving a berth</h3>
+    <ul>
+      <li><strong>Do not release mooring lines until the engine has started and warmed up.</strong></li>
+      <li>Watch the <strong>stern as well as the bow</strong>, and be aware of wind and tide.</li>
+    </ul>
+
+    <h3>Picking up a mooring</h3>
+    <ul>
+      <li>Have a <strong>boat hook ready</strong>.</li>
+      <li><strong>Approach the buoy into the wind</strong> so the vessel isn't blown over the mooring.</li>
+      <li>Put the <strong>engine in neutral near the mooring line</strong> so the propeller isn't fouled — and <strong>don't turn the motor off until the mooring is secured</strong>.</li>
+    </ul>
+
+    <h3>Anchoring</h3>
+    <div class="key"><span class="klab">The rule of thumb</span>
+      <p>Pay out anchor rope <strong>three times the water depth</strong> — more in rough seas or windy conditions. Always anchor <strong>under the lee of the land</strong> where you can.</p>
+    </div>
+    <ul>
+      <li>Anchoring is a <strong>safety measure</strong> as well as routine: it holds the vessel head to the conditions and stops you drifting out to sea or onto the shore. It's the first move when <strong>the engine won't start</strong>.</li>
+      <li><strong>Lower the anchor</strong> — never hurl anchor and chain overboard together, or the chain will entangle the flukes and the anchor will drag.</li>
+      <li><strong>Don't turn the engine off until you're sure the anchor is secure.</strong> Use engine power to manoeuvre while setting and retrieving.</li>
+      <li>Always <strong>take a transit</strong> and check regularly that you're not dragging — watch rope tension and your position.</li>
+      <li><strong>Never anchor from the stern — you risk swamping the vessel.</strong></li>
+      <li>Vessels <strong>must not anchor in any channel</strong> so as to impede other craft.</li>
+      <li>Stow the anchor securely afterwards.</li>
+    </ul>
+
+    <h3>Knots to know</h3>
+    <p>The handbook illustrates these eight: <strong>figure of eight</strong>, <strong>reef knot</strong>, <strong>bowline</strong>, <strong>running bowline</strong>, <strong>rolling hitch</strong>, <strong>sheet bend</strong>, <strong>bowline bend</strong> and <strong>round turn and two half hitches</strong>.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Knot</th><th>What it's for</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Figure of eight</strong></td><td>A stopper — keeps a line from running out through a block or fairlead</td></tr>
+        <tr><td><strong>Reef knot</strong></td><td>Joining two ropes of equal thickness</td></tr>
+        <tr><td><strong>Bowline</strong></td><td>A fixed loop that won't slip or jam — the general-purpose boating knot</td></tr>
+        <tr><td><strong>Running bowline</strong></td><td>A bowline that forms a running noose</td></tr>
+        <tr><td><strong>Rolling hitch</strong></td><td>Securing a line to a spar or another rope under lengthways load</td></tr>
+        <tr><td><strong>Sheet bend</strong></td><td>Joining two ropes of <em>unequal</em> thickness</td></tr>
+        <tr><td><strong>Bowline bend</strong></td><td>Two interlocked bowlines joining heavy lines</td></tr>
+        <tr><td><strong>Round turn and two half hitches</strong></td><td>Making fast to a ring, rail or bollard under load</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Inland waters</h3>
+    <ul>
+      <li>Expect <strong>submerged trees, shallow sand bars and snags</strong>. Inland waterways are often <strong>murky and constantly changing</strong>.</li>
+      <li>It is <strong>not feasible to remove or mark all hazards</strong> — maintain a safe speed and a proper lookout, and seek local knowledge.</li>
+      <li>Familiarise yourself with the area <strong>each time before any high-speed activity</strong>.</li>
+      <li>Take care after <strong>heavy rain or flooding</strong> — floating trees, branches and debris. As water levels <strong>recede, new hazards are uncovered</strong>.</li>
+      <li><strong>Dam walls and spillways should be avoided at all times.</strong></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 18 ============ -->
+<section class="sec" id="s-pwc" data-title="Personal water craft">
+  <button class="sechead" type="button"><span class="idx">18</span><h2>Personal water craft</h2><span class="pages">pp. 52–63</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p class="rec">Not needed for the motor boat licence itself, but PWC rules appear in Knowledge Tests 5 and 6, and a PWC is legally <strong>a motor boat</strong> — so the general rules all apply to it.</p>
+
+    <div class="key"><span class="klab">Definition</span>
+      <p>A PWC is a small vessel using an <strong>inboard jet drive</strong> as its primary propulsion, designed to be operated by a person <strong>sitting, standing or kneeling on</strong> the vessel rather than inside it.</p>
+    </div>
+
+    <h3>The PWC-specific rules</h3>
+    <ul>
+      <li><strong>A PWC must not be operated between sunset and sunrise.</strong></li>
+      <li>Registration numbers: <strong>at least 100 mm high</strong>, prominent, <strong>towards the bow on both sides</strong>, in a contrasting colour, not obscured by artwork. (Registered under the <em>Marine and Safety (Motor Boats and Licences) By-laws 2023</em>.)</li>
+      <li>A <strong>safe operation sticker</strong> must be displayed <strong>adjacent to the controls</strong> — it is an offence not to display it.</li>
+      <li>Attach the <strong>cut-out safety lanyard</strong> to your wrist or life jacket.</li>
+      <li>Same speed rules as any boat: <strong>5 knots within 120 m</strong> of a swimmer, a wader or a vessel showing Code Flag A; <strong>5 knots within 60 m</strong> of another vessel, the shoreline or a mooring buoy.</li>
+      <li>Freestyling banned within <strong>200 m of a swimmer</strong> and within <strong>200 m of shore where a dwelling is within 100 m</strong>. Freestyling is the cause of most public complaints.</li>
+      <li>BAC limit <strong>0.05</strong>, as for motor boats.</li>
+    </ul>
+
+    <h3>PWC safety equipment</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Equipment</th><th>Smooth</th><th>Sheltered</th><th>All other waters</th></tr></thead>
+      <tbody>
+        <tr><td>Life jacket</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Flares</td><td class="no">—</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>EVDS</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>Fire extinguisher (0.75 kg)</td><td class="yes">Required</td><td class="yes">Required</td><td class="yes">Required</td></tr>
+        <tr><td>EPIRB or PLB (GPS-enabled)</td><td class="no">—</td><td class="no">—</td><td class="yes">Required</td></tr>
+        <tr><td>Tow line</td><td class="no">—</td><td class="no">—</td><td class="yes">Required</td></tr>
+        <tr><td>Radio</td><td class="no">—</td><td class="no">—</td><td class="yes">Required</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Life jackets on a PWC:</strong> operator <em>and</em> passengers must wear one. <strong>Level 100 or Level 50</strong> in smooth and sheltered waters; <strong>Level 100 or above</strong> in open or coastal waters. <strong>Inflatable life jackets are not permitted on PWC.</strong> Wear a wetsuit, gloves and booties — Tasmanian water is cold, and a wetsuit adds flotation and guards against cuts. Impact-resistant goggles or glasses are recommended.</p>
+    <p class="rec">For an organised event outside sheltered waters, MAST may approve carrying <strong>one each of the EPIRB/PLB, radio and towline per group</strong>.</p>
+
+    <h3>Handling a jet drive</h3>
+    <div class="warn"><span class="klab">The single most important PWC fact</span>
+      <p><strong>You must have power to steer.</strong> A jet drive has no rudder — direction comes from thrust through the steering nozzle. Let the engine return to idle or shut off and <strong>you lose all steering control</strong>: the craft continues in the direction it was already heading no matter which way you turn the bars. Collisions happen when a rider <strong>reduces power</strong> instead of applying it. <strong>To avoid a collision, apply power to turn, then reduce power once clear.</strong></p>
+    </div>
+    <ul>
+      <li>To turn: reduce speed, turn the handlebars, shift weight <strong>into</strong> the turn, and apply <strong>sufficient throttle</strong> to complete it. Higher thrust = sharper turn; too little throttle and it won't turn, too much and it may spin out.</li>
+      <li>Always allow <strong>plenty of room for stopping</strong> — releasing the throttle does not stop you.</li>
+      <li>A PWC at <strong>60 km/h (32 knots) travels 100 m in 6 seconds</strong> — distances are far harder to judge at speed.</li>
+      <li><strong>Ignition safety switch:</strong> a lanyard to the wrist or life jacket shuts the engine down if you're thrown off. If your craft has no switch, have one installed. Otherwise the craft has a <strong>self-circling feature</strong> — it idles in slow circles so you can re-board, so keep the idle speed correctly set.</li>
+      <li><strong>Warning:</strong> strong jet streams are dangerous — never open the throttle with anyone directly behind the jet nozzle.</li>
+    </ul>
+
+    <h3>Boarding, capsize and beaching</h3>
+    <ul>
+      <li><strong>Shallow water:</strong> board from the side or rear (some models are too unstable for side boarding). In surf, <strong>side boarding is safer</strong>. Point the nose into the surf or current and check the area is clear first.</li>
+      <li><strong>Deep water:</strong> board <strong>via the rear</strong> — both hands on the back, pull up, kneel, then move to the seat.</li>
+      <li><strong>Capsized:</strong> turn off the engine and remove the lanyard. Swim to the rear. Right it by <strong>gripping the ride plate with your left hand and pushing down on the gunwale rail with your right hand or foot</strong>. Never put your hand in the intake grill; don't get hit as it comes over. <strong>Most makers put a decal showing which way to roll</strong> — rolling it the wrong way can cause serious damage. Head for shore afterwards to check for water damage.</li>
+      <li><strong>Beaching:</strong> check for obstructions, swimmers and craft; approach as slowly as conditions allow; <strong>stop the engine before reaching the beaching point</strong> or you'll suck pebbles, sand and weed into the intake and damage the impeller. <strong>Step off on the seaward side</strong> so a wave can't push the craft onto you, and don't leave it unattended.</li>
+    </ul>
+
+    <h3>Towing and swamping</h3>
+    <ul>
+      <li><strong>Towing a PWC:</strong> keep the <strong>bow up out of the water</strong>, tow from the <strong>lower hitching point</strong>, keep speed to a minimum, and have the driver ride it in the normal position. Some models need the water inlet hose clamped first — check the manual.</li>
+      <li><strong>Submerged PWC:</strong> remove from water → drain hull via the bung → remove spark plugs → lay on its side, <strong>exhaust down, carburettors up</strong> → crank to expel water, <strong>no more than 30 seconds at a time with a 10-second break</strong> → refit dry plugs → restart on full choke → rev hard to clear the crank cases, watching temperature → check fuel and oil for water → <strong>run in the water for 20 minutes</strong> to dry out. Have it serviced afterwards.</li>
+    </ul>
+
+    <h3>PWC maintenance figures</h3>
+    <ul>
+      <li>Initial service after <strong>10 hours</strong> when new; then every <strong>50 hours or 3 months</strong>, whichever comes first.</li>
+      <li><strong>Ninety percent of starting problems are spark plugs</strong> — discard them every <strong>10–20 hours</strong> and carry a correctly gapped spare set.</li>
+      <li>Run on <strong>unleaded fuel</strong>; oil to manufacturer spec, minimum <strong>TW-3</strong> rating. Never let the oil run dry. Check fuel and oil tanks <strong>every day</strong>.</li>
+      <li>Change gears <strong>only at idle</strong> (on PWC with reverse). A stiff gearshift needs immediate investigation.</li>
+      <li>Fit drain plugs before entering the water; drain the hull after <strong>every</strong> use. Flush the cooling system after use — <strong>start the engine before turning the water on</strong>, or it will fill with water within minutes.</li>
+      <li>Clogged intake at sea: turn off, wait <strong>at least 5 seconds</strong>, restart; try reverse if fitted; otherwise stop the engine, <strong>remove the lanyard</strong>, and clear the intake grate by hand.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 19 ============ -->
+<section class="sec" id="s-ski" data-title="Water-skiing &amp; diver below">
+  <button class="sechead" type="button"><span class="idx">19</span><h2>Water-skiing &amp; diver below</h2><span class="pages">p. 65</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="key"><span class="klab">Towing rules</span>
+      <ul>
+        <li>An <strong>observer is required</strong>, watching the skier at all times — minimum age <strong>14</strong>, or <strong>12 if they hold a provisional motor boat licence</strong>.</li>
+        <li>Maximum <strong>three skiers towed simultaneously</strong>.</li>
+        <li><strong>Daylight hours only.</strong></li>
+        <li>Every person being towed must wear an approved life jacket — <strong>Level 150, 100, 50 or 50S</strong>; <strong>50S is recommended</strong>.</li>
+        <li>The same rules apply to <strong>wakeboarding, aquaplaning and biscuiting</strong>.</li>
+      </ul>
+    </div>
+    <p>The observer transfers messages from the skier to the driver so the driver can concentrate on operating the boat, and must <strong>immediately tell the operator</strong> if there is danger or potential danger to the skier, if the skier signals, or if the skier has a mishap.</p>
+    <p><strong>Ski access lanes</strong> let skiers reach the beach and are therefore <strong>off limits to swimmers and other vessels</strong>. Always <strong>ski in an anti-clockwise direction</strong>, and know the local rules and 5-knot zones. These activities account for the <strong>majority of boating injuries and hospitalisations</strong>.</p>
+    <p class="rec">On a PWC, towing also requires the operator to hold a licence <strong>and</strong> PWC endorsement, and — because an observer is mandatory — skiing can only occur from a <strong>2 or 3 seater</strong> PWC. Operator, observer and skier all wear jackets. Ski anti-clockwise in confined areas such as the South Esk River, Lake Trevallyn, Lake Barrington and the Derwent at New Norfolk.</p>
+
+    <h3>Diver below</h3>
+    <ul>
+      <li>Any boat with divers operating from it must display signals <strong>by day or night</strong>.</li>
+      <li>The daytime signal is <strong>Code Flag &ldquo;A&rdquo;</strong>, at least <strong>500 mm long by 400 mm wide, visible 360&deg;</strong>.</li>
+      <li>Divers on board a boat displaying the &ldquo;A&rdquo; flag are <strong>exempt from wearing a life jacket</strong>.</li>
+      <li>The boat <strong>may be under power</strong> while displaying the flag but <strong>must not exceed 5 knots</strong>.</li>
+      <li>Everyone else must keep to <strong>5 knots within 120 metres</strong> of it.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 20 ============ -->
+<section class="sec" id="s-emerg" data-title="Emergencies &amp; incidents">
+  <button class="sechead" type="button"><span class="idx">20</span><h2>Emergencies &amp; incidents</h2><span class="pages">pp. 66–68</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <h3>Person overboard</h3>
+    <div class="key"><span class="klab">The worst thing you can do is jump in after them</span>
+      <ol style="margin-bottom:0">
+        <li><strong>Place the motor in neutral</strong> to stop the propeller and <strong>swing the helm so the propeller is away</strong> from the person.</li>
+        <li><strong>Throw a lifebuoy, horseshoe or life jacket</strong> and keep them in sight at all times.</li>
+        <li>Approach <strong>slowly, heading into the wind and swell</strong> so the person drifts down to the boat.</li>
+        <li>Help them in <strong>preferably over the stern</strong> — taking them over the side may capsize or swamp a small craft. On yachts with overhanging sterns, pull them in at the <strong>lowest point of freeboard</strong>.</li>
+        <li><strong>Practise the procedure</strong> whenever you can.</li>
+      </ol>
+    </div>
+
+    <h3>Capsize</h3>
+    <p>A capsize can happen <strong>in seconds</strong> — causes are excessive speed, rough seas, surf, high wind, <strong>shifting weight</strong>, inexperience and stupidity.</p>
+    <ul>
+      <li>Keep your life jacket <strong>accessible</strong>, and <strong>wear it</strong> in vessels under 6 m.</li>
+      <li><strong>Survivors should remain together.</strong></li>
+      <li><strong>Always stay with the floating vessel — never try to swim to shore.</strong></li>
+    </ul>
+
+    <h3>Towing another boat</h3>
+    <p>The law of the sea says you <strong>must help someone in distress</strong>, which may mean towing.</p>
+    <ul>
+      <li>Use a <strong>long towline</strong>.</li>
+      <li><strong>Share the load between the rear corners</strong> of your boat: run a bridle from each corner and pass it through the eye at the end of the line.</li>
+      <li>Ask the other skipper to secure the line to the <strong>bow eye</strong> the trailer wire hooks to, or a cleat/bollard on a larger vessel.</li>
+      <li>Make sure the <strong>other boat's motor leg is in the water</strong> so it trails better.</li>
+      <li>Ask that boat's crew to move <strong>most of their weight aft</strong>.</li>
+      <li><strong>Set a sensible speed.</strong></li>
+    </ul>
+
+    <h3>Engine won't start</h3>
+    <p><strong>First: anchor to maintain your position</strong> while you sort the engine out. Then work through:</p>
+    <ul>
+      <li>Does the tank have <strong>fuel</strong>? Is the <strong>breather open</strong>? Is the <strong>fuel line connected</strong>, and free of kinks?</li>
+      <li>Is the <strong>fuel bulb hard</strong>? If it won't prime, is there a lack of fuel or a perished line?</li>
+      <li>Is the <strong>air intake clear</strong>? Is the motor <strong>cranking fast enough</strong>? Check battery connections if it cranks slowly or not at all.</li>
+      <li>If it won't start, <strong>wait 5 minutes and try again</strong> — it may be flooded.</li>
+      <li>Flat battery or broken starter cord? You may be able to start with a <strong>rope around the flywheel</strong>.</li>
+      <li>Still nothing? <strong>Clean or change the spark plugs</strong>, then contact your <strong>local volunteer coastal radio station</strong>.</li>
+    </ul>
+
+    <h3>Fire</h3>
+    <p>Fuel fires spread rapidly and generate intense heat; few people can fight them. <strong>The answer is prevention.</strong> Many fires and explosions happen during or immediately after refuelling.</p>
+    <ol>
+      <li><strong>Shut down engines, motors, fans and heating devices before refuelling.</strong></li>
+      <li><strong>Never smoke while refuelling.</strong></li>
+      <li>Leave room for <strong>fuel expansion</strong> and wipe up spills.</li>
+      <li>Refuel <strong>portable tanks on shore, not in the boat</strong>.</li>
+      <li>Check the bilge for <strong>leakage, fuel odour and ventilation</strong>.</li>
+      <li>Use only <strong>approved marine stoves</strong>.</li>
+      <li>Keep mast and rigging <strong>well clear of powerlines</strong> at ramps, in car parks and on rivers.</li>
+      <li>Install the recommended extinguisher — <strong>20BE dry chemical minimum</strong> on outboard and inboard power boats; with a galley, consider an extinguisher <em>and</em> a fire blanket. Preferred location: <strong>adjacent to the driver's seat or the exit</strong>.</li>
+    </ol>
+
+    <h4>LP gas</h4>
+    <ul>
+      <li>Cylinders in a <strong>well-ventilated space on deck</strong>, well secured.</li>
+      <li><strong>Turn valves off at the cylinder immediately after use.</strong></li>
+      <li>In a fire, <strong>remove cylinders from the heat source</strong>; if that's impossible, <strong>keep them cool by spraying water</strong>.</li>
+      <li>If flames threaten to engulf a cylinder, <strong>evacuate the vessel</strong>.</li>
+      <li>On a leak: close all valves and ventilate. <strong>Do not operate electrical switches until the air is clear</strong> — a spark can ignite the gas.</li>
+      <li>Fit a gas alarm or gas-detecting shut-off device.</li>
+    </ul>
+
+    <h3>Carbon monoxide</h3>
+    <div class="warn"><span class="klab">Odourless, colourless, deadly</span>
+      <p>Engine and generator exhaust contains <strong>carbon monoxide</strong>, which can cause <strong>brain damage or death</strong>. Signs of poisoning: <strong>nausea, headache, dizziness, drowsiness, loss of consciousness</strong>. CO collects <strong>around the back of the boat</strong> when engines or generators are running.</p>
+    </div>
+
+    <h3>Reporting an incident</h3>
+    <p>If you are injured, your boat is damaged, or you are involved in a <strong>near miss</strong>, you must complete a <strong>Marine Incident Report Form</strong> — available on the MAST website, where an information sheet explains what counts as a marine incident. The data feeds a national project.</p>
+  </div>
+</section>
+
+<!-- ============ 21 ============ -->
+<section class="sec" id="s-glossary" data-title="Glossary">
+  <button class="sechead" type="button"><span class="idx">21</span><h2>Glossary</h2><span class="pages">p. 69</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <div class="tablewrap"><table>
+      <thead><tr><th style="width:26%">Term</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Abaft</strong></td><td>Toward the back</td></tr>
+        <tr><td><strong>Abeam</strong></td><td>Abreast, or at right angles to the fore-and-aft line of the boat</td></tr>
+        <tr><td><strong>Aft</strong></td><td>Toward the stern</td></tr>
+        <tr><td><strong>Bow</strong></td><td>The front end of the boat</td></tr>
+        <tr><td><strong>Give way</strong></td><td>Slow, stop, go astern or change course to keep clear</td></tr>
+        <tr><td><strong>Gunwales</strong></td><td>The top edge of the boat's side (pronounced <em>gunnel</em>)</td></tr>
+        <tr><td><strong>Go astern</strong></td><td>Go backwards; put the engine in reverse</td></tr>
+        <tr><td><strong>Heave to</strong></td><td>To stop or slow down until heavy weather abates</td></tr>
+        <tr><td><strong>Leeward</strong></td><td>The direction opposite that from which the wind is blowing</td></tr>
+        <tr><td><strong>Knot</strong></td><td>1 nautical mile per hour; <strong>1.852 km/h</strong></td></tr>
+        <tr><td><strong>Port side</strong></td><td>Left side of the boat when looking forward</td></tr>
+        <tr><td><strong>Starboard side</strong></td><td>Right side of the boat when looking forward</td></tr>
+        <tr><td><strong>Stem the tide</strong></td><td>Go forward against the current</td></tr>
+        <tr><td><strong>Stern</strong></td><td>The back end of the boat</td></tr>
+        <tr><td><strong>Underway</strong></td><td>In motion; not at anchor or tied to jetty or shore</td></tr>
+        <tr><td><strong>Wash</strong></td><td>Waves made by a vessel underway</td></tr>
+        <tr><td><strong>Windward</strong></td><td>The direction from which the wind blows</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+<!-- ============ 22 ============ -->
+<section class="sec" id="s-tests" data-title="Boating Knowledge Tests 1–7">
+  <button class="sechead" type="button"><span class="idx">22</span><h2>Boating Knowledge Tests 1–7</h2><span class="pages">from the handbook</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>All seven tests exactly as printed in the handbook, with MAST's answer key built in. Click an answer to mark it; the reasoning appears underneath. Your answers are remembered on this device.</p>
+    <div style="display:flex;gap:9px;flex-wrap:wrap;margin:14px 0 4px">
+      <button class="btn" id="resetQuiz" type="button">Reset all answers</button>
+      <span class="score mono" id="totalScore" style="align-self:center"></span>
+    </div>
+    <div id="quizzes"></div>
+  </div>
+</section>
+
+<!-- ============ 23 ============ -->
+<section class="sec" id="s-cards" data-title="Flashcard drill">
+  <button class="sechead" type="button"><span class="idx">23</span><h2>Flashcard drill</h2><span class="pages">70 cards</span><span class="chev">&#9654;</span></button>
+  <div class="secbody">
+    <p>The facts most likely to slip: distances, thresholds, light characteristics and definitions. Tap a card to reveal the answer.</p>
+    <div class="fcwrap">
+      <div class="fcbar">
+        <span class="mono" id="fcPos">1 / 70</span>
+        <span class="mono" id="fcTag"></span>
+      </div>
+      <div class="fc" id="fc" role="button" tabindex="0" aria-live="polite">
+        <div class="tag" id="fcTopic"></div>
+        <div class="front" id="fcFront"></div>
+        <div class="back" id="fcBack"></div>
+        <div class="hint">tap to reveal</div>
+      </div>
+      <div class="fcnav">
+        <button class="btn" id="fcPrev" type="button">&larr; Prev</button>
+        <button class="btn" id="fcFlip" type="button">Flip</button>
+        <button class="btn" id="fcNext" type="button">Next &rarr;</button>
+        <button class="btn" id="fcShuffle" type="button">Shuffle</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p class="nores hidden" id="noResults">No matches. Try a different word.</p>
+
+<footer class="foot">
+  <p>Condensed from the <strong>Tasmanian Safe Boating Handbook</strong>, Marine and Safety Tasmania (MAST), June 2024 edition, 72 pages. Page references point back to that PDF.</p>
+  <p>This is a study aid, not the legislation. MAST notes that information is subject to change without notice — check <strong>mast.tas.gov.au</strong> for the current handbook and the full schedules of smooth-water areas and 5-knot zones before relying on anything here. MAST Hobart: 1300&nbsp;135&nbsp;513.</p>
+</footer>
+
+  </main>
+</div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var store = {
+  get: function(k,d){ try{ var v=localStorage.getItem(k); return v===null?d:JSON.parse(v); }catch(e){ return d; } },
+  set: function(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---------- boat helper for question diagrams ---------- */
+function boat(x,y,rot,label,col){
+  return '<g transform="translate('+x+','+y+') rotate('+rot+')">'+
+    '<path d="M0,-16 L8,-4 L8,14 L-8,14 L-8,-4 Z" fill="'+(col||'var(--surface)')+'" stroke="var(--ink)" stroke-width="2"/></g>'+
+    (label?'<text x="'+x+'" y="'+(y+30)+'" text-anchor="middle" font-size="13" font-weight="700" font-family="IBM Plex Mono, monospace" fill="var(--ink)">'+label+'</text>':'');
+}
+var DIA_CROSS = '<svg viewBox="0 0 210 120" style="display:block;max-width:240px;margin:10px 0 4px" role="img" aria-label="Boat A crossing from the left, boat B heading down">'+
+  '<path d="M40 84 L96 40" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="4 4"/>'+
+  '<path d="M150 34 L150 88" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="4 4"/>'+
+  boat(40,80,45,'A','#7FBF6A')+boat(150,34,180,'B','#E4674F')+'</svg>';
+var DIA_OVER = '<svg viewBox="0 0 210 130" style="display:block;max-width:240px;margin:10px 0 4px" role="img" aria-label="A sailing boat overtaking a power boat">'+
+  '<path d="M104 108 q26 -22 0 -50" stroke="var(--accent)" stroke-width="2" fill="none" marker-end="url(#qa1)"/>'+
+  '<defs><marker id="qa1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs>'+
+  boat(70,96,0,'SAIL','#7FBF6A')+boat(140,38,0,'POWER','#E4674F')+'</svg>';
+var DIA_SPECIAL = '<svg viewBox="0 0 70 130" style="display:block;max-width:66px;margin:10px 0 4px" role="img" aria-label="A yellow buoy with a yellow X topmark">'+
+  '<path d="M20 6 L46 32 M46 6 L20 32" stroke="var(--card-fill)" stroke-width="7" stroke-linecap="round"/>'+
+  '<rect x="24" y="42" width="18" height="58" fill="var(--card-fill)" stroke="var(--ink)" stroke-width="1.5"/>'+
+  '<path d="M14 124 L18 100 L48 100 L52 124 Z" fill="var(--card-fill)" stroke="var(--ink)" stroke-width="1.5"/></svg>';
+
+/* ---------- quiz data (verbatim from the handbook, MAST answer key) ---------- */
+var TESTS = [
+ {n:1, ref:'p. 15', qs:[
+  {q:'When are you required to have a licence?', o:['Only if you are under 25 years old.','Only if you don&rsquo;t know how to drive a boat.','To operate a recreational vessel with an engine of 4hp or more.','When you are operating only in salt-water areas.'], a:2,
+   w:'The 4&nbsp;hp threshold is the single most repeated number in the handbook &mdash; it governs both the licence and registration.'},
+  {q:'In Tasmania, the following vessels are required to be registered with MAST:', o:['Only power driven vessels.','Only sailing vessels fitted with an engine.','Vessels fitted with an engine of 4hp or more.','None of the above.'], a:2,
+   w:'Same threshold as the licence. A sailing vessel with a 4&nbsp;hp+ auxiliary is caught by it too.'},
+  {q:'At what age is a person able to get a provisional licence?', o:['Twelve (12) years of age.','Fifteen (15) years of age.','Ten (10) years of age.','None of the above.'], a:0,
+   w:'Provisional licences run from 12 to 17, with the same pre-requisites as a full licence &mdash; and five restrictions (adult aboard, no night, 20&nbsp;knots, no skiers, 10&nbsp;knots aquaplaning).'}
+ ]},
+ {n:2, ref:'p. 27', qs:[
+  {q:'It is important to let someone know where you are going in the boat so that:', o:['If you catch lots of fish, the other person can go to the same place.','The person can notify authorities of your intended destination should you fail to return on time.','They can meet you out on the water later in the day.'], a:1,
+   w:'And tell them <em>how many are on board</em> and when you&rsquo;ll be back &mdash; then tell them again when you&rsquo;ve returned.'},
+  {q:'It is important that the skipper instructs passengers about:', o:['How to bait their fishing hook.','How to operate the toilet.','Safety equipment and how to use it.','How to tie the correct knots.'], a:2,
+   w:'Every occupant must know where the safety gear is stowed and how to use it &mdash; including the life jackets.'},
+  {q:'When launching your boat at the boat ramp:', o:['Remove lights from the trailer when the boat is nearly in the water.','Remove winch cable hook and safety chain prior to reversing down the ramp.','Make as many preparations as possible in the parking area.','Reverse down the ramp until the trailer wheels are in the sand off the end of the boat ramp.'], a:2,
+   w:'Ramp etiquette: everything that can be done in the car park is done in the car park. Note (b) is the <em>retrieving</em> trick &mdash; when retrieving you run the winch cable out before reversing, but the boat stays hooked on when launching until it&rsquo;s in the water.'},
+  {q:'Which is the most up-to-date weather forecast available?', o:['Bureau of Meteorology.','The local newspaper.','Last night&rsquo;s television news.'], a:0,
+   w:'Print and TV have deadlines. The BOM issues routine forecasts twice daily at 5&nbsp;am and 4&nbsp;pm, and warnings immediately, updated every six hours.'},
+  {q:'A motor boat should be serviced:', o:['Each time the car engine is serviced.','Every 1000 operating hours.','At least annually.','When it sounds like it needs a service.'], a:2,
+   w:'Manufacturers typically recommend a specialist service every 12 months even if the engine is barely used. Heavy use: gearbox oil every 3 months.'}
+ ]},
+ {n:3, ref:'p. 35', qs:[
+  {q:'When is it compulsory to carry an EPIRB?', o:['It is not compulsory but it is recommended.','When operating a vessel of any length outside sheltered waters.','When operating a vessel of any length in smooth waters.'], a:1,
+   w:'&ldquo;Any length&rdquo; is the key phrase &mdash; there is no size exemption once you&rsquo;re beyond sheltered waters. A marine radio is required there too.'},
+  {q:'You must carry the following number of Life Jackets on a motorised recreational vessel:', o:['One for each non-swimmer.','One for each child on board.','One for each person on board.','Life Jackets are only required if you are going more than 120 metres offshore.'], a:2,
+   w:'Carried for everyone; <em>worn</em> by everyone in a boat under 6&nbsp;m under power, and by all children under 12 in a boat of any length under power.'},
+  {q:'An orange smoke flare should be used:', o:['At night in an emergency.','During daylight in an emergency.','When the expiry date has been reached.','Either in day or night.'], a:1,
+   w:'Smoke is a daylight signal only &mdash; visible about 4&nbsp;km at sea level. Hold it to leeward. Red hand flares and parachute flares are the night signals.'},
+  {q:'A fire extinguisher is required:', o:['On all vessels with an engine.','On vessels without a bailer.','On vessels with an inboard engine.','On vessels without a fire blanket.'], a:0,
+   w:'All vessels with an engine, including PWC (0.75&nbsp;kg). Under 8&nbsp;m: one 0.9&nbsp;kg, 5BE.'},
+  {q:'Indicate the safety items below that MUST be carried on a small vessel in sheltered waters. <em>(Select all that apply.)</em>',
+   o:['Life jackets','Radar','Fishing tackle','Fire extinguisher','Anchor','Marine radio','Esky','Bailer','Flares / EVDS','Oars','Depth sounder','EPIRB','VHF'],
+   multi:[0,3,4,7,8,9],
+   w:'MAST&rsquo;s answer: life jackets, fire extinguisher, anchor, bailer, oars and flares. In sheltered waters a marine radio and EPIRB are <em>recommended</em>, not required &mdash; they become compulsory beyond sheltered waters. (Oars are required because the question specifies a small vessel, i.e. under 6&nbsp;m.)'}
+ ]},
+ {n:4, ref:'p. 46', qs:[
+  {q:'Two small power-driven vessels are crossing as shown. Indicate the correct response.'+DIA_CROSS, o:['Since they are both power boats, they should alter course a little to avoid a collision.','Boat A should give way.','Boat B should give way.'], a:2,
+   w:'Boat A is on Boat B&rsquo;s <strong>starboard</strong> side, so B is the give-way vessel &mdash; and B must also avoid crossing ahead of A.'},
+  {q:'What is the sound signal for &ldquo;I am altering course to port&rdquo;?', o:['Three short blasts.','One long blast followed by two short blasts.','Two short blasts.','One short blast.'], a:2,
+   w:'One = starboard, two = port, three = astern, five or more = &ldquo;I doubt you are taking sufficient action&rdquo;.'},
+  {q:'What lights are required on a power driven vessel less than 12 metres in length that is underway at night or in reduced visibility?', o:['Sidelights and a green masthead light.','Red and green sidelights and either an all-round white light or a stern and masthead light.','Two all-round white lights.','Red and green sidelights only.'], a:1,
+   w:'Two permitted combinations: masthead + sidelights + sternlight, <em>or</em> an all-round white light + sidelights. Under 7&nbsp;m and 7&nbsp;knots max, an all-round white alone will do.'},
+  {q:'A vessel is overtaking another as indicated. Which statement is true?'+DIA_OVER, o:['Power must give way to sail.','The sailboat must stay clear of the powerboat.','The situation depends on the direction of the wind.','Both vessels should alter course.'], a:1,
+   w:'The overtaking rule beats the power-gives-way-to-sail rule. <strong>Any</strong> vessel overtaking &mdash; sail or power &mdash; keeps clear of the vessel being overtaken.'},
+  {q:'When heading up a river from sea you should keep which channel markers on your starboard side?', o:['Green channel markers.','Red channel markers.','White channel markers.','Black channel markers.'], a:0,
+   w:'Coming in from the sea: red to port, green to starboard. Going back out, it reverses.'}
+ ]},
+ {n:5, ref:'p. 51', qs:[
+  {q:'When crossing a barway:', o:['Turn around in the break if you feel the waves are too big.','Hit the swell hard and ensure the vessel leaves the water.','Plan well and gain local knowledge prior to going on the water.','It is best at low tide when the water is very shallow.'], a:2,
+   w:'Never turn around inside the break, never go airborne, and remember an ebbing (outgoing) tide makes a barway more dangerous.'},
+  {q:'Inland waters should be navigated with caution because:', o:['Fresh water causes propellers to cavitate.','A variety of hazards occur at different lake levels.','Trout are easily scared by outboards.'], a:1,
+   w:'As water levels recede, new navigational hazards are uncovered; after rain or flooding, debris appears. Not all hazards can be marked.'},
+  {q:'When arriving at a berth it is important to:', o:['Bring the vessel alongside with maximum speed.','Approach the berth with the wind behind the vessel.','Trail mooring lines in the water whilst approaching the berth.','Approach slowly into the wind and current.'], a:3,
+   w:'Into the wind and current, because it&rsquo;s easier to apply ahead power than astern power to oppose them. Fenders out beforehand; secure bow and stern before stopping the engine.'},
+  {q:'A blue and white vertically divided flag on a vessel means:', o:['Diver below &ndash; keep clear.','I am not under command.','I am about to change course to port.','I have a pilot on board &ndash; keep clear.'], a:0,
+   w:'Code Flag &ldquo;A&rdquo;. <strong>Blue</strong> and white = diver below (5&nbsp;knots within 120&nbsp;m). <strong>Red</strong> and white = Flag &ldquo;H&rdquo;, pilot on board.'},
+  {q:'What kind of navigation mark is this?'+DIA_SPECIAL, o:['An isolated danger mark.','A safe water mark.','A channel-blocked mark.','A special mark.'], a:3,
+   w:'Yellow with a yellow X topmark. In Tasmania these most commonly mark fish farm boundaries. An isolated danger mark is black with a red band and two black balls.'}
+ ]},
+ {n:6, ref:'p. 66', qs:[
+  {q:'An observer for water-skiing should:', o:['Keep a lookout for the driver for other boats approaching.','Keep a watch forward for logs and debris.','Keep a watch on the water-skier and report information to the boat driver.','Only be required with an inexperienced water-skier.'], a:2,
+   w:'The observer watches the skier only &mdash; the skipper still owes a separate 360&deg; lookout. Minimum age 14, or 12 with a provisional licence.'},
+  {q:'When using a personal water craft, the operator must:', o:['Follow the rules and regulations for power driven craft.','Abide by the speed limits imposed by the manufacturer.','Vary speed according to sea conditions.','Only abide by the rules and regulations if there are swimmers in the water.'], a:0,
+   w:'A PWC is classified as a motor boat &mdash; every power-driven rule applies, plus the PWC-specific ones (no operation sunset to sunrise, safe operation sticker, 100&nbsp;mm numbers near the bow, no inflatable jackets).'},
+  {q:'Ski access lanes:', o:['Are race paths and courses for skiers to use.','Are areas where skiers should not fall over under any circumstances.','Are areas designed for skiers to access the shore.'], a:2,
+   w:'Because they exist to let skiers reach the beach, they are off limits to swimmers and other vessels.'},
+  {q:'A red and white vertically divided flag on a vessel means:', o:['Diver below &ndash; keep clear.','I am not under command.','I am about to change course to port.','I have a pilot on board &ndash; keep clear.'], a:3,
+   w:'Code Flag &ldquo;H&rdquo;. The ship is approaching its berth under a pilot&rsquo;s control &mdash; keep clear at all times. Compare with the blue and white Flag &ldquo;A&rdquo;.'}
+ ]},
+ {n:7, ref:'p. 69', qs:[
+  {q:'If you are out in a power-driven vessel in calm weather and the motor cuts out unexpectedly, you should:', o:['Fire off all your flares.','Radio MAYDAY.','Drop the anchor and assess your options.','Swim for shore.'], a:2,
+   w:'Anchor first so you hold position while you troubleshoot. MAYDAY is for grave and imminent danger; flares are an offence unless used for rescue.'},
+  {q:'LP Gas cylinders should be:', o:['Left on at all times.','Turned off in case of fire.','Turned off when not in use.','Stowed below deck.'], a:2,
+   w:'Valves off at the cylinder immediately after use, cylinders secured in a well-ventilated space <em>on deck</em> &mdash; not below.'},
+  {q:'If someone falls overboard you must:', o:['Jump in straight away to locate them.','Radio for assistance.','Place motor in neutral, swing the propeller away and throw something buoyant.','Put the motor in reverse and back the boat towards them.'], a:2,
+   w:'Neutral, helm over so the prop swings clear, throw flotation, keep them in sight, then approach slowly into the wind and swell and recover over the stern.'},
+  {q:'When towing another vessel it is important to:', o:['Get the boats on the plane as quickly as possible.','Keep the towline short so you can communicate easily.','Keep the weight aft in the vessel being towed.','Tie the towline around your outboard.'], a:2,
+   w:'Weight aft and the motor leg left in the water make the towed boat trail properly. Use a <em>long</em> line and a bridle across your rear corners; sensible speed.'},
+  {q:'If you are involved in a marine incident that caused damage to a vessel or injury to a person you must:', o:['Inform your nearest boating club.','Record details in your log.','Take photos of the damage.','Complete a Marine Incident Report Form.'], a:3,
+   w:'Required for injury, damage <em>and near misses</em>. The form is on the MAST website; the data feeds a national project.'}
+ ]}
+];
+
+/* ---------- build quizzes ---------- */
+var LT='abcdefghijklm';
+var saved = store.get('tasbq_v1', {});
+var host = document.getElementById('quizzes');
+var html='';
+TESTS.forEach(function(t,ti){
+  html += '<div class="quiz" id="quiz'+t.n+'"><div class="quizhead"><b>Boating Knowledge Test No. '+t.n+'</b>'+
+          '<span class="score mono" data-score="'+ti+'"></span></div>';
+  t.qs.forEach(function(qq,qi){
+    var cls = qq.multi ? 'qq multi' : 'qq';
+    html += '<div class="'+cls+'" id="q'+ti+'_'+qi+'"><p><span class="qn">Q'+(qi+1)+'</span>'+qq.q+'</p><div class="opts">';
+    qq.o.forEach(function(op,oi){
+      html += '<button class="opt" type="button" data-t="'+ti+'" data-q="'+qi+'" data-o="'+oi+'"><span class="lt">'+LT[oi]+'</span><span>'+op+'</span></button>';
+    });
+    html += '</div>';
+    if(qq.multi){ html += '<div style="margin-top:9px"><button class="btn" type="button" data-check="'+ti+'_'+qi+'">Check my selection</button></div>'; }
+    html += '<p class="why">'+qq.w+'</p></div>';
+  });
+  html += '</div>';
+});
+host.innerHTML = html;
+
+function markSingle(ti,qi,oi,persist){
+  var t=TESTS[ti], qq=t.qs[qi], box=document.getElementById('q'+ti+'_'+qi);
+  var btns=box.querySelectorAll('.opt');
+  for(var i=0;i<btns.length;i++){
+    btns[i].disabled=true; btns[i].classList.remove('correct','wrong');
+    if(i===qq.a) btns[i].classList.add('correct');
+  }
+  if(oi!==qq.a) btns[oi].classList.add('wrong');
+  box.classList.add('done');
+  if(persist!==false){ saved[ti+'_'+qi]=oi; store.set('tasbq_v1',saved); }
+  updateScores();
+}
+function markMulti(ti,qi,sel,persist){
+  var qq=TESTS[ti].qs[qi], box=document.getElementById('q'+ti+'_'+qi);
+  var btns=box.querySelectorAll('.opt');
+  for(var i=0;i<btns.length;i++){
+    btns[i].disabled=true; btns[i].classList.remove('sel','correct','wrong');
+    var isAns=qq.multi.indexOf(i)>-1, picked=sel.indexOf(i)>-1;
+    if(isAns) btns[i].classList.add('correct');
+    else if(picked) btns[i].classList.add('wrong');
+  }
+  box.classList.add('done');
+  if(persist!==false){ saved[ti+'_'+qi]=sel; store.set('tasbq_v1',saved); }
+  updateScores();
+}
+function isRight(ti,qi,v){
+  var qq=TESTS[ti].qs[qi];
+  if(qq.multi){
+    if(!Array.isArray(v)) return false;
+    if(v.length!==qq.multi.length) return false;
+    for(var i=0;i<qq.multi.length;i++){ if(v.indexOf(qq.multi[i])<0) return false; }
+    return true;
+  }
+  return v===qq.a;
+}
+function updateScores(){
+  var tot=0, totDone=0, totQ=0;
+  TESTS.forEach(function(t,ti){
+    var got=0, done=0;
+    t.qs.forEach(function(qq,qi){
+      totQ++;
+      var k=ti+'_'+qi;
+      if(k in saved){ done++; totDone++; if(isRight(ti,qi,saved[k])){ got++; tot++; } }
+    });
+    var el=document.querySelector('[data-score="'+ti+'"]');
+    el.textContent = done ? got+' / '+t.qs.length+' correct' : t.qs.length+' questions';
+  });
+  document.getElementById('totalScore').textContent = totDone ? ('Overall '+tot+' / '+totDone+' answered correctly ('+totQ+' questions total)') : (totQ+' questions across 7 tests');
+}
+
+host.addEventListener('click', function(e){
+  var chk = e.target.closest('[data-check]');
+  if(chk){
+    var parts=chk.getAttribute('data-check').split('_'), ti=+parts[0], qi=+parts[1];
+    var box=document.getElementById('q'+ti+'_'+qi), sel=[];
+    box.querySelectorAll('.opt.sel').forEach(function(b){ sel.push(+b.getAttribute('data-o')); });
+    markMulti(ti,qi,sel); chk.style.display='none';
+    return;
+  }
+  var b = e.target.closest('.opt');
+  if(!b || b.disabled) return;
+  var ti=+b.getAttribute('data-t'), qi=+b.getAttribute('data-q'), oi=+b.getAttribute('data-o');
+  if(TESTS[ti].qs[qi].multi){ b.classList.toggle('sel'); }
+  else { markSingle(ti,qi,oi); }
+});
+
+Object.keys(saved).forEach(function(k){
+  var p=k.split('_'), ti=+p[0], qi=+p[1];
+  if(!TESTS[ti]||!TESTS[ti].qs[qi]) return;
+  if(TESTS[ti].qs[qi].multi){
+    markMulti(ti,qi,saved[k],false);
+    var c=document.querySelector('[data-check="'+ti+'_'+qi+'"]'); if(c) c.style.display='none';
+  } else { markSingle(ti,qi,saved[k],false); }
+});
+updateScores();
+
+document.getElementById('resetQuiz').addEventListener('click', function(){
+  saved={}; store.set('tasbq_v1',{});
+  host.querySelectorAll('.opt').forEach(function(b){ b.disabled=false; b.classList.remove('correct','wrong','sel'); });
+  host.querySelectorAll('.qq').forEach(function(d){ d.classList.remove('done'); });
+  host.querySelectorAll('[data-check]').forEach(function(c){ c.style.display=''; });
+  updateScores();
+});
+
+/* ---------- flashcards ---------- */
+var CARDS = [
+ ['Licensing','At what engine size does a licence become compulsory?','An engine of <b>4 hp or greater</b> on any recreational vessel &mdash; the same threshold that triggers registration. PWC included.'],
+ ['Licensing','How do you get a Tasmanian Motor Boat Licence?','Complete the <b>MAST BoatSafe Practical Tuition Course</b> with an accredited provider &mdash; the only route. Roughly 4&ndash;5 hours of theory and practical; MAST issues the licence once the provider is satisfied.'],
+ ['Licensing','The five provisional licence restrictions','Accompanied by a responsible adult · no operating at night · never over <b>20 knots</b> · no towing skiers · no towing an aquaplaner over <b>10 knots</b>. Ages 12&ndash;17.'],
+ ['Registration','How high must registration numbers be, and where?','<b>150 mm</b> high on <b>each side</b> of the boat. A PWC uses <b>100 mm</b> numbers, prominent and <b>towards the bow</b> on both sides.'],
+ ['Registration','When does a tender need its own registration?','Never, if it <b>does not exceed 4.5 m</b> and is used <b>within 0.5 nautical miles</b> of the larger vessel &mdash; it carries the parent vessel&rsquo;s number.'],
+ ['Registration','How long do you have to lodge a change of registered operator?','<b>14 days</b>, lodged with MAST by both seller and purchaser, with the fee. Same 14 days for a mooring change of ownership.'],
+ ['Moorings','How often must a mooring be lifted and inspected?','<b>At least once every two years</b> &mdash; every part of it. MAST recommends more often. The buoy must be conspicuous, <b>no less than 200 mm</b> vertical diameter, permit number above the waterline.'],
+ ['Cold water','What is the 1 : 10 : 1 principle?','<b>1 minute</b> of cold shock (uncontrolled breathing) · <b>10 minutes</b> of cold incapacitation (swim failure) · <b>1 hour</b> to hypothermia.'],
+ ['Cold water','At what body temperature does hypothermia begin?','Below <b>35&deg;C</b>. Normal is about 36.5&deg;C. Shivering and mental confusion come first, then unconsciousness.'],
+ ['Cold water','How much faster does cold water take heat from the body than air?','<b>25 times</b> faster at the same temperature. Tasmanian sea: 8&ndash;18&deg;C; inland waters 2&ndash;17&deg;C. Drowning risk rises nearly <b>five times</b> below 15&deg;C.'],
+ ['Trip prep','The fuel rule of thumb','<b>One third out, one third home, one third in reserve.</b>'],
+ ['Weather','When does the BOM issue routine boating forecasts?','<b>Twice daily, at 5:00 am and 4:00 pm</b>, for <b>nine</b> Tasmanian coastal regions plus the larger inland lakes, covering waters within <b>60 nautical miles</b> of the coast.'],
+ ['Weather','The four BOM wind warnings and their speeds','Small Craft Wind Alert (inland lakes) <b>&gt;20 kn</b> · Strong Wind Warning <b>25&ndash;33 kn</b> · Gale Warning <b>34&ndash;47 kn</b> · Storm Warning <b>&gt;47 kn</b>. Warnings repeat every six hours.'],
+ ['Weather','How much stronger can a gust be than the forecast average?','<b>Up to 40%</b> &mdash; more again with land effects. Forecast wind speed is the average over <b>10 minutes</b>.'],
+ ['Weather','What is significant wave height?','The average of the <b>highest one-third</b> of waves. Wave height itself is the vertical distance from <b>crest to trough</b>.'],
+ ['Weather','Which way do winds circulate around a high and a low?','<b>Anti-clockwise around a high, clockwise around a low</b> (southern hemisphere), following the isobars.'],
+ ['Capacity','How is boat capacity calculated per person?','<b>80 kg per person</b> plus <b>10 kg</b> personal gear. A child <b>under 1</b> is not counted; a child <b>1 to under 12</b> counts as <b>half an adult</b>.'],
+ ['Capacity','Where must a capacity label be displayed?','<b>Near the control area, visible to the operator at all times.</b> An Australian Builders Plate (all new boats after <b>July 2006</b>) may be substituted.'],
+ ['Capacity','What is the greatest cause of boating accidents?','<b>Overloading</b> &mdash; also one of the easiest ways to capsize, and a large contributor to fatalities.'],
+ ['Areas','Define sheltered waters','Waters <b>not exceeding 2 nautical miles seaward of land on the north and east coasts</b>, from Cape Grim east and south to South East Cape &mdash; plus all smooth waters and specific named areas. Excludes the west coast unless named.'],
+ ['Areas','Define coastal waters','All waters <b>west of South East Cape to Cape Grim</b>, and all waters <b>beyond 2 nm</b> of mainland Tasmania around the north and east.'],
+ ['Equipment','Which four items are recommended in smooth and sheltered waters but required in coastal waters?','<b>Marine radio (VHF), EPIRB, radar reflector, and first aid kit and water.</b> A heaving line and lifebuoy follow a different pattern: recommended in smooth water, required in sheltered water <b>for boats over 6&nbsp;m</b>, and required in coastal water.'],
+ ['Equipment','What flares are required in each area?','Smooth: recommended only. Sheltered: <b>2 orange + 2 red</b>. Coastal: <b>2 orange + 2 red + 2 parachute</b>.'],
+ ['Equipment','What must accompany an EVDS if it replaces handheld flares?','A <b>GPS-EPIRB and a VHF radio</b>. In coastal waters <b>two parachute flares are still required</b>. An EVDS is not a torch.'],
+ ['Equipment','Fire extinguisher sizes by vessel length','PWC <b>one 0.75 kg</b> · under 8 m <b>one 0.9 kg</b> · 8&ndash;12 m <b>two 0.9 kg</b> · over 12 m <b>three 0.9 kg or one 0.9 + one 1.5 kg</b>. All 5BE (10BE for the larger option).'],
+ ['Equipment','What must the bailer be?','A solidly constructed <b>metal or plastic bucket with 2 metres of rope</b> attached. Doubles as a firefighting tool and an emergency sea anchor.'],
+ ['Equipment','Which Australian Standards apply?','Life jackets <b>AS 4758</b> · flares <b>AS 2092</b> · EPIRBs <b>AS 4280.1</b> · anchors <b>AS 2198</b>.'],
+ ['Life jackets','When must a life jacket be worn?','In any recreational motor boat or motor-propelled tender <b>under 6 m while under power</b>; and by <b>all children under 12</b> in a boat of <b>any length</b> under power. Exempt inside a deckhouse, cabin or secure enclosed space.'],
+ ['Life jackets','Which level for which water?','<b>Level 50 or greater</b> in smooth waters; <b>Level 100 or greater</b> in sheltered and coastal waters. Lightweight craft (kayak, canoe, SUP): <b>Level 50 or 50S</b>.'],
+ ['Life jackets','What is a Level 50S?','<b>Level 50 special purpose</b> &mdash; similar buoyancy to a Level 50 but it does not meet the standard&rsquo;s colour requirements. Permitted for kayakers, PWC in sheltered waters, and people being towed.'],
+ ['Life jackets','How close must a CO&sub2; cylinder be to its stated weight?','<b>Within two grams</b> of the minimum gross weight engraved on it. Replace it if corroded, pierced or underweight.'],
+ ['Distress','What do MAYDAY, PAN PAN and S&Eacute;CURIT&Eacute; mean?','<b>MAYDAY</b> &mdash; distress: grave and imminent danger, immediate assistance. <b>PAN PAN</b> &mdash; urgency: safety of the vessel or a person. <b>S&Eacute;CURIT&Eacute;</b> &mdash; safety: an important navigational or weather warning follows.'],
+ ['Distress','What frequency must an EPIRB use?','<b>406 MHz</b> &mdash; the only frequency the satellite system recognises. It transmits for at least <b>48 hours</b>, must be <b>registered with AMSA</b>, and must be tested monthly. A PLB cannot substitute for an EPIRB.'],
+ ['Radio','Which VHF channel, and who monitors it?','<b>Channel 16</b>, the distress and calling channel &mdash; keep the radio on it with <b>INTL mode</b> selected. Volunteer coast stations monitor it <b>24 hours</b>; Tas Maritime Radio <b>7 am&ndash;7 pm</b> statewide.'],
+ ['Radio','Can a mobile phone replace a marine radio?','<b>No.</b> A radio transmission can be heard by other vessels in the vicinity. Carry the phone anyway, in a plastic bag.'],
+ ['Speed','The two speed distances','<b>5 knots within 60 m</b> of a wharf, jetty, mooring, shoreline or another boat. <b>5 knots within 120 m</b> of a swimmer, a wader, or a dive flag &ldquo;A&rdquo;.'],
+ ['Speed','What counts as freestyling, and where is it banned?','Erratic, non-directional driving &mdash; wake jumping, donuts. Banned within <b>200 m of a swimmer</b> and within <b>200 m of shore where a dwelling is within 100 m</b> of that shore.'],
+ ['Speed','How do you recognise more than 5 knots?','5 knots is a <b>fast walking speed</b>. <b>A boat that is planing is exceeding 5 knots.</b>'],
+ ['Navigation','What is chart datum?','The <b>lowest predictable level to which the tide is likely to fall</b>. All charted soundings are referenced to it, so <b>total depth = charted depth + tide height</b>.'],
+ ['Navigation','How do you keep a chart up to date?','Via the RAN Hydrographic Section&rsquo;s weekly <b>&ldquo;Notice to Mariners&rdquo;</b>; local ones also appear in newspapers and on MAST&rsquo;s website and Facebook page. Never navigate from a road map, and cruising guides are not for navigation.'],
+ ['Give way','Who keeps clear of whom?','Power keeps clear of <b>sail, fishing, not under command, restricted manoeuvrability</b>. Sail keeps clear of <b>fishing, NUC, RAM</b>. Fishing keeps clear of <b>NUC and RAM</b>.'],
+ ['Give way','Two power vessels crossing &mdash; who gives way?','The vessel that has the other <b>on its own starboard side</b>, and it must <b>avoid crossing ahead</b> of the other.'],
+ ['Give way','Two power vessels head-on?','<b>Both alter course to starboard</b>, so each passes on the <b>port side</b> of the other.'],
+ ['Give way','Which rule beats power-gives-way-to-sail?','<b>Overtaking.</b> Any vessel overtaking &mdash; sail or power &mdash; keeps out of the way of the vessel being overtaken. Also: a sailing vessel under engine counts as power-driven.'],
+ ['Marks','Which side do you pass a red mark coming in from sea?','Keep the <b>red port mark on your port (left)</b> side and the <b>green starboard mark on your starboard (right)</b> side. Leaving harbour, reverse it.'],
+ ['Marks','How do you read cardinal topmarks?','<b>North</b> &mdash; both cones up. <b>South</b> &mdash; both cones down. <b>East</b> &mdash; base to base. <b>West</b> &mdash; point to point (wine glass). Safe water lies in that direction from the hazard.'],
+ ['Marks','Cardinal light characters','<b>N</b> continuous VQ or Q · <b>E</b> VQ(3) 5s or Q(3) 10s · <b>S</b> VQ(6)+LFl 10s or Q(6)+LFl 10s · <b>W</b> VQ(9) 10s or Q(9) 15s. Think clock face: 3, 6, 9, 12.'],
+ ['Marks','Isolated danger mark &mdash; look and light?','Two <b>black balls</b>, black body with a <b>red band</b>. Danger of limited extent with navigable water all round; pass any side but not too close. Light: <b>white, Group Flashing 2</b>.'],
+ ['Marks','What does a yellow mark with a yellow X mean?','A <b>special mark</b> &mdash; tide poles, spoil grounds, underwater pipes, and most often in Tasmania <b>fish farm boundaries</b>. Shows a yellow light when lit.'],
+ ['Marks','What should you do if your anchor snags near a submarine cable sign?','<b>Do not retrieve it &mdash; cut the line.</b> Anchoring near submarine cables is prohibited.'],
+ ['Lights','When must navigation lights be shown?','<b>Sunset to sunrise</b>, whether at anchor or under way &mdash; and during daylight in <b>restricted visibility</b>. Under way means not anchored, moored or tied to the shore.'],
+ ['Lights','Power-driven vessel under 12 m, under way','Either <b>masthead light + sidelights + sternlight</b>, or an <b>all-round white light + sidelights</b>. Under 7 m with a max speed of 7 knots: an all-round white alone (sidelights if practicable).'],
+ ['Lights','What lights show restricted manoeuvrability?','Three all-round lights in a vertical line &mdash; <b>red, white, red</b>; by day, three shapes &mdash; <b>ball, diamond, ball</b>. Add masthead, sidelights and sternlight if making way.'],
+ ['Sound','1, 2, 3 and 5 short blasts','<b>1</b> = altering to starboard · <b>2</b> = altering to port · <b>3</b> = engines astern (stopping) · <b>5 or more</b> = I am unsure of your intentions and doubt you are taking sufficient action.'],
+ ['Flags','Flag A versus Flag H','<b>A</b> &mdash; blue and white, vertically divided: <b>diver below</b>, 5 knots within 120 m, minimum 500&times;400 mm, visible 360&deg;. <b>H</b> &mdash; red and white, vertically divided: <b>pilot on board</b>, keep clear.'],
+ ['Anchoring','How much anchor rope do you pay out?','<b>Three times the water depth</b> as a rule of thumb &mdash; more in rough seas or wind. Lower the anchor rather than hurling it, take a transit, and <b>never anchor from the stern</b>.'],
+ ['Handling','Trim, freeboard, stability &mdash; define each','<b>Trim</b>: balance fore and aft. <b>Freeboard</b>: gunwale to waterline. <b>Stability</b>: how easily she heels and how quickly she returns upright.'],
+ ['Handling','How do you approach a berth or a mooring?','<b>Slowly, into the wind and current</b> &mdash; it is easier to apply ahead power than astern power against them. Fenders out first; secure bow and stern before stopping the engine.'],
+ ['Bars','What makes a barway more dangerous?','An <b>ebbing (outgoing) tide</b>. Never turn around inside the break, never hit waves at speed, and coming in, stay on the <b>back of the swell</b> without running down its face.'],
+ ['Skiing','Ski observer requirements','Minimum age <b>14</b>, or <b>12 if they hold a provisional motor boat licence</b>. Maximum <b>three skiers</b> at once, <b>daylight hours only</b>, everyone towed in a Level 150/100/50/50S jacket (50S recommended). Ski <b>anti-clockwise</b>.'],
+ ['PWC','Two rules unique to PWC','<b>No operation between sunset and sunrise</b>, and a <b>safe operation sticker displayed adjacent to the controls</b> (an offence not to). Also: no inflatable life jackets, 100 mm numbers near the bow.'],
+ ['PWC','Why must you apply power to avoid a collision on a PWC?','A jet drive steers <b>only with thrust</b>. At idle or with the engine off you lose all steering &mdash; the craft carries on in the direction it was heading. Apply power to turn, then reduce it once clear.'],
+ ['Emergency','The person-overboard sequence','<b>Neutral</b> and swing the helm so the prop is away &rarr; <b>throw flotation</b> and keep them in sight &rarr; approach <b>slowly into wind and swell</b> &rarr; recover <b>over the stern</b> &rarr; practise it. Never jump in after them.'],
+ ['Emergency','What do you do first if the engine cuts out?','<b>Anchor</b> to hold your position, then work through fuel, breather, fuel line, primer bulb, air intake, battery and plugs. If flooded, wait <b>5 minutes</b>.'],
+ ['Emergency','After a capsize, what do you do?','<b>Stay with the floating vessel</b> &mdash; never swim for shore. Survivors remain together. Life jacket accessible, and worn in anything under 6 m.'],
+ ['Emergency','Signs of carbon monoxide poisoning','<b>Nausea, headache, dizziness, drowsiness, loss of consciousness.</b> It is odourless and colourless, comes from engine and generator exhaust, and collects <b>around the back of the boat</b>.'],
+ ['Emergency','When must you file a Marine Incident Report Form?','If you are <b>injured</b>, your boat is <b>damaged</b>, or you are involved in a <b>near miss</b>. Forms are on the MAST website.'],
+ ['Dates','The four renewal dates','Boat registration <b>31 December</b> · mooring registration <b>30 June</b> · motor boat licence <b>30 June</b> (valid up to 3 years) · PWC endorsement <b>30 June</b>.'],
+ ['Glossary','How fast is one knot?','One nautical mile per hour &mdash; <b>1.852 km/h</b> (the handbook also quotes 1.85 km/h).'],
+ ['Glossary','Windward and leeward','<b>Windward</b> is the direction the wind blows <em>from</em>; <b>leeward</b> is the opposite. Anchor under the lee of the land, and never approach a lee shore.']
+];
+
+var order = CARDS.map(function(_,i){return i;}), pos=0, flipped=false;
+var elFront=document.getElementById('fcFront'), elBack=document.getElementById('fcBack'),
+    elTopic=document.getElementById('fcTopic'), elPos=document.getElementById('fcPos'), fcBox=document.getElementById('fc');
+function renderCard(){
+  var c=CARDS[order[pos]];
+  elTopic.textContent=c[0]; elFront.innerHTML=c[1]; elBack.innerHTML=c[2];
+  elPos.textContent=(pos+1)+' / '+CARDS.length;
+  fcBox.classList.toggle('flipped', flipped);
+}
+function step(d){ pos=(pos+d+CARDS.length)%CARDS.length; flipped=false; renderCard(); }
+fcBox.addEventListener('click', function(){ flipped=!flipped; renderCard(); });
+fcBox.addEventListener('keydown', function(e){ if(e.key===' '||e.key==='Enter'){ e.preventDefault(); flipped=!flipped; renderCard(); } });
+document.getElementById('fcNext').addEventListener('click', function(){ step(1); });
+document.getElementById('fcPrev').addEventListener('click', function(){ step(-1); });
+document.getElementById('fcFlip').addEventListener('click', function(){ flipped=!flipped; renderCard(); });
+document.getElementById('fcShuffle').addEventListener('click', function(){
+  for(var i=order.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=order[i]; order[i]=order[j]; order[j]=t; }
+  pos=0; flipped=false; renderCard();
+});
+document.getElementById('fcTag').textContent='tap card to reveal · '+CARDS.length+' cards';
+renderCard();
+
+/* ---------- sections, TOC, search ---------- */
+var secs = Array.prototype.slice.call(document.querySelectorAll('section.sec'));
+var toc = document.getElementById('tocList');
+secs.forEach(function(s,i){
+  var li=document.createElement('li');
+  li.innerHTML='<a href="#'+s.id+'"><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+s.dataset.title+'</a>';
+  toc.appendChild(li);
+  s.querySelector('.sechead').addEventListener('click', function(){ s.classList.toggle('open'); });
+});
+toc.addEventListener('click', function(e){
+  var a=e.target.closest('a'); if(!a) return;
+  var t=document.querySelector(a.getAttribute('href'));
+  if(t) t.classList.add('open');
+});
+document.getElementById('expandAll').addEventListener('click', function(){ secs.forEach(function(s){ s.classList.add('open'); }); });
+document.getElementById('collapseAll').addEventListener('click', function(){ secs.forEach(function(s){ s.classList.remove('open'); }); });
+document.getElementById('toQuiz').addEventListener('click', function(){
+  var t=document.getElementById('s-tests'); t.classList.add('open');
+  t.scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+/* store original HTML for un-highlighting */
+secs.forEach(function(s){ s.dataset.orig = s.querySelector('.secbody').innerHTML; });
+var origTitles = secs.map(function(s){ return s.querySelector('.sechead h2').innerHTML; });
+
+function clearMarks(){
+  secs.forEach(function(s,i){
+    if(s.dataset.marked==='1'){
+      if(s.id!=='s-tests' && s.id!=='s-cards'){ s.querySelector('.secbody').innerHTML = s.dataset.orig; }
+      s.querySelector('.sechead h2').innerHTML = origTitles[i];
+      s.dataset.marked='0';
+    }
+    s.classList.remove('hidden');
+  });
+}
+function escapeRe(t){ return t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+function highlight(node, re){
+  var walker=document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null);
+  var hits=[], n;
+  while((n=walker.nextNode())){
+    if(n.parentNode && /^(SCRIPT|STYLE|MARK)$/.test(n.parentNode.nodeName)) continue;
+    if(re.test(n.nodeValue)){ hits.push(n); }
+    re.lastIndex=0;
+  }
+  var count=0;
+  hits.forEach(function(t){
+    var frag=document.createDocumentFragment(), last=0, m; re.lastIndex=0;
+    while((m=re.exec(t.nodeValue))!==null){
+      frag.appendChild(document.createTextNode(t.nodeValue.slice(last,m.index)));
+      var mk=document.createElement('mark'); mk.textContent=m[0]; frag.appendChild(mk);
+      last=m.index+m[0].length; count++;
+      if(m[0].length===0) re.lastIndex++;
+    }
+    frag.appendChild(document.createTextNode(t.nodeValue.slice(last)));
+    t.parentNode.replaceChild(frag,t);
+  });
+  return count;
+}
+var qEl=document.getElementById('q'), qCount=document.getElementById('qcount'), noRes=document.getElementById('noResults');
+var tId;
+qEl.addEventListener('input', function(){
+  clearTimeout(tId); tId=setTimeout(runSearch, 160);
+});
+function runSearch(){
+  var term=qEl.value.trim();
+  clearMarks();
+  if(term.length<2){ qCount.textContent=''; noRes.classList.add('hidden'); return; }
+  var re=new RegExp(escapeRe(term),'gi');
+  var total=0, shown=0;
+  secs.forEach(function(s,i){
+    var body=s.querySelector('.secbody'), head=s.querySelector('.sechead h2');
+    var hay = (s.dataset.title+' '+body.textContent);
+    re.lastIndex=0;
+    if(re.test(hay)){
+      shown++;
+      s.classList.add('open');
+      var c=0;
+      if(s.id!=='s-tests' && s.id!=='s-cards'){ c+=highlight(body, new RegExp(escapeRe(term),'gi')); }
+      c+=highlight(head, new RegExp(escapeRe(term),'gi'));
+      s.dataset.marked='1';
+      total+=c;
+    } else {
+      s.classList.add('hidden');
+    }
+  });
+  qCount.textContent = shown? (total+' match'+(total===1?'':'es')+' in '+shown+' section'+(shown===1?'':'s')) : 'no matches';
+  noRes.classList.toggle('hidden', shown>0);
+}
+qEl.addEventListener('keydown', function(e){ if(e.key==='Escape'){ qEl.value=''; runSearch(); } });
+
+/* ---------- scrollspy ---------- */
+var links = Array.prototype.slice.call(toc.querySelectorAll('a'));
+function spy(){
+  var best=null, bestTop=-1e9;
+  secs.forEach(function(s,i){
+    if(s.classList.contains('hidden')) return;
+    var t=s.getBoundingClientRect().top-90;
+    if(t<=0 && t>bestTop){ bestTop=t; best=i; }
+  });
+  links.forEach(function(a,i){ a.classList.toggle('active', i===best); });
+}
+window.addEventListener('scroll', spy, {passive:true});
+spy();
+})();
+</script>
+</body>
+</html>

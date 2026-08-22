@@ -1,0 +1,8 @@
+# OneDrive / Windows / macOS cruft
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Scratch folder holding git lock files this sandbox could not delete.
+# Safe to remove this folder and this entry once it's gone.
+_to_delete/
